@@ -11,3 +11,9 @@ grounded answers,qwen2.5:7b,citation correctness,,pending: run in Colab
 "grounded answers, citations in prose (before)",qwen2.5:3b,accuracy (en),0.9,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
 "grounded answers, citations in prose (before)",qwen2.5:3b,accuracy (fr),0.95,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
 "grounded answers, citations in prose (before)",qwen2.5:3b,citation correctness,0.0167,"n=60, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+grounded answers,qwen2.5:3b,accuracy,0.95,"n=60, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+grounded answers,qwen2.5:3b,accuracy (ar),0.95,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+grounded answers,qwen2.5:3b,accuracy (en),0.95,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+grounded answers,qwen2.5:3b,accuracy (fr),0.95,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+grounded answers,qwen2.5:3b,citation correctness,0.8333,"n=60, JSON citations (chunk ids), hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+grounded answers,qwen2.5:3b,JSON fallback rate,0.0,n=60; share of answers where the JSON failed twice

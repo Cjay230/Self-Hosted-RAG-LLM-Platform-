@@ -1,13 +1,31 @@
 [theme]
-# One accent colour on neutral greys.
+# Friendly dashboard look: dark violet sidebar, soft lavender page, white cards, violet accent.
+# System fonts only: the app runs offline, so no web fonts are fetched.
 base = "light"
-primaryColor = "#1F6F8B"
-backgroundColor = "#FAFAFB"
-secondaryBackgroundColor = "#F1F3F5"
-textColor = "#1F2328"
-borderColor = "#D9DDE2"
+primaryColor = "#6D4AFF"
+backgroundColor = "#F4F2FB"
+secondaryBackgroundColor = "#ECE8F8"
+textColor = "#1F1B2E"
+linkColor = "#5B47B8"
+borderColor = "#E2DCF3"
 showWidgetBorder = true
-baseRadius = "6px"
+showSidebarBorder = false
+baseRadius = "12px"
+buttonRadius = "10px"
+baseFontSize = 14
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+violetColor = "#6D4AFF"
+greenColor = "#3AAE6B"
+orangeColor = "#F08A3C"
+redColor = "#E5484D"
+blueColor = "#3B82F6"
+
+[theme.sidebar]
+backgroundColor = "#1E1B2E"
+secondaryBackgroundColor = "#2A2640"
+textColor = "#D9D5EA"
+borderColor = "#34304A"
+violetColor = "#B5A4FF"
 
 [client]
 # Hides the Deploy button and developer menu items: this app stays on the laptop.

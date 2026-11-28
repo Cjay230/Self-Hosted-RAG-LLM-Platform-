@@ -4,7 +4,8 @@
     python -m eval.run_local crosslingual                    E1b: 15 questions asked in another language
     python -m eval.run_local answers --method hybrid         E3 + E4: accuracy, citations, refusals
     python -m eval.run_local export  --method hybrid         E5 + E6: prompts to paste into a cloud model
-    python -m eval.run_local quant   --method hybrid         E7: RAM, latency and tokens/s on CPU
+    python -m eval.run_local quant   --method hybrid         E7: RAM, latency and tokens/s on CPU, 3B and 7B
+    python -m eval.run_local ksweep  --method hybrid         E7 fallback: 3B cost and accuracy at k = 3, 5, 8
 
 Every step uses the same functions as notebook 06, so the numbers are comparable.
 """
@@ -287,9 +288,67 @@ def run_quant(method, models, budget_min):
                    note + f"peak working set of the Ollama processes (Windows counter); {free_before:.0f} MiB free before loading; {processor}")
 
 
+def run_ksweep(method, base_model="qwen2.5:3b", depths=(3, 5, 8)):
+    """E7 fallback: cost against retrieval depth on the 3B model, the knob we control.
+    Same 20 questions at k = 3, 5 and 8; accuracy, prompt tokens, latency and tokens/s per depth."""
+    import gc
+    import subprocess
+    from src.retrieval import Index
+    from src.llm import answer, citation_correct
+    from eval.score import score_answer
+    facts = load_questions()[0].head(20)                           # the same 20 questions as the 7B/3B comparison
+
+    # Eight chunks of up to 500 tokens can pass Ollama's default 4096-token window, and Ollama
+    # would silently drop the start of the prompt (the rules). A copy of the same model with an
+    # 8192-token window is used for every depth, so the three runs differ only in k.
+    model = base_model + "-ctx8k"
+    modelfile = os.path.join(RESULTS, "Modelfile.ctx8k")
+    with open(modelfile, "w") as f:
+        f.write(f"FROM {base_model}\nPARAMETER num_ctx 8192\n")
+    subprocess.run(["ollama", "create", model, "-f", modelfile], check=True, capture_output=True)
+
+    # Retrieve once at the deepest k, then free the encoder before the model needs the memory.
+    index = Index(read_jsonl(os.path.join(DATA, "chunks.jsonl")), dense=method != "tfidf")
+    top = {q: index.retrieve(q, max(depths), method) for q in facts.question}
+    del index
+    gc.collect()
+
+    for k in depths:
+        checkpoint = os.path.join(RESULTS, f"ksweep_raw_k{k}.jsonl")
+        open(checkpoint, "w").close()
+        rows = []
+        for number, fact in enumerate(facts.itertuples(), start=1):
+            chunks = top[fact.question][:k]                        # the first k of the same ranking
+            out = answer(fact.question, chunks, model)
+            o = out["ollama"]
+            row = {"question": fact.question, "answer": out["answer"], "attempts": out["attempts"],
+                   "correct": score_answer(out["answer"], fact.expected_answer, fact.answer_type),
+                   "cited_right": citation_correct(out["citations"], chunks, fact.quote),
+                   "quote_retrieved": any(norm_text(fact.quote) in norm_text(c["text"]) for c in chunks),
+                   "latency_s": (o["total_duration"] - o["load_duration"]) / 1e9,
+                   "prompt_tokens": o["prompt_eval_count"], "prompt_s": o["prompt_eval_duration"] / 1e9,
+                   "output_tokens": o["eval_count"], "output_s": o["eval_duration"] / 1e9}
+            rows.append(row)
+            with open(checkpoint, "a", encoding="utf-8") as f:
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            print(f"[k={k} {number}/20] {row['latency_s']:.0f}s prompt {row['prompt_tokens']} tok, "
+                  f"correct {row['correct']}, {out['answer'][:50]!r}", flush=True)
+
+        table = pd.DataFrame(rows)
+        setting = f"3b 4-bit CPU only, k={k}"
+        note = f"{MACHINE}; n=20 (the first 20 facts), {method} retrieval, JSON citations, 8192-token window; "
+        for metric, value in [("accuracy", table.correct.mean()), ("citation correctness", table.cited_right.mean()),
+                              ("quote in the k chunks", table.quote_retrieved.mean()),
+                              ("mean_prompt_tokens", table.prompt_tokens.mean()), ("max_prompt_tokens", table.prompt_tokens.max()),
+                              ("latency_s", table.latency_s.mean()),
+                              ("tokens_per_s", table.output_tokens.sum() / table.output_s.sum()),
+                              ("prompt_tokens_per_s", table.prompt_tokens.sum() / table.prompt_s.sum())]:
+            log_result("quantization", "retrieval depth", setting, metric, float(value), note + "timings from Ollama response fields")
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("step", choices=["retrieval", "crosslingual", "answers", "export", "quant"])
+    parser.add_argument("step", choices=["retrieval", "crosslingual", "answers", "export", "quant", "ksweep"])
     parser.add_argument("--method", default="hybrid", choices=METHODS)
     parser.add_argument("--model", default="qwen2.5:3b")
     parser.add_argument("--budget-min", type=float, default=40, help="quant: minutes allowed per model")
@@ -302,6 +361,8 @@ def main():
         run_answers(args.method, args.model)
     elif args.step == "export":
         run_export(args.method)
+    elif args.step == "ksweep":
+        run_ksweep(args.method)
     else:
         run_quant(args.method, ["qwen2.5:3b", "qwen2.5:7b"], args.budget_min)
 

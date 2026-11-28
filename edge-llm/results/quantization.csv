@@ -21,8 +21,6 @@ sweep,3b 4-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 
 sweep,3b 4-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
 sweep,3b 4-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
 sweep,3b 4-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
-sweep,3b 4-bit CPU only,latency_s,,pending: run in Colab
-sweep,3b 4-bit CPU only,tokens_per_s,,pending: run in Colab
 sweep,3b 8-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
 sweep,3b 8-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
 sweep,3b 8-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
@@ -35,3 +33,10 @@ sweep,3b 16-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-
 sweep,3b 16-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
 sweep,3b 16-bit CPU only,latency_s,,not measured: only the default 4-bit tags are downloaded on this laptop
 sweep,3b 16-bit CPU only,tokens_per_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,3b 4-bit CPU only,latency_s,22.9518,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; from Ollama response fields (total minus load)"
+sweep,3b 4-bit CPU only,latency_s_median,23.0877,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; from Ollama response fields"
+sweep,3b 4-bit CPU only,tokens_per_s,12.3872,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; from Ollama response fields (generation)"
+sweep,3b 4-bit CPU only,prompt_tokens_per_s,79.6528,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; from Ollama response fields (reading the prompt)"
+sweep,3b 4-bit CPU only,mean_prompt_tokens,1661.8,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; from Ollama response fields"
+sweep,3b 4-bit CPU only,mean_output_tokens,25.05,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; from Ollama response fields"
+sweep,3b 4-bit CPU only,peak_ram_mib,2575.9805,"CPU-only, i7-13620H, 16 GB RAM; 20 of 20 questions, grounded prompts, hybrid k=5, JSON citations; peak working set of the Ollama processes (Windows counter); 2115 MiB free before loading; qwen2.5:3b 0 B in VRAM"

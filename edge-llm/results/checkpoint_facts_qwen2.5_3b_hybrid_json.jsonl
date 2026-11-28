@@ -44,3 +44,17 @@
 {"question": "Dans quelle ville le serveur sera-t-il hébergé ?", "answer": "Marseille", "citations": [], "attempts": 1, "latency_s": 30.172139406204224}
 {"question": "Combien d'ingénieurs seront détachés sur le projet ?", "answer": "2", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.60282325744629}
 {"question": "Quand aura lieu la réunion de suivi ?", "answer": "La réunion de suivi aura lieu le 16 décembre, en visioconférence.", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.04103446006775}
+{"question": "Dans quelle langue les rapports mensuels seront-ils rédigés ?", "answer": "anglais", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.0514497756958}
+{"question": "Quel est le délai de réponse aux incidents ?", "answer": "Le délai de réponse aux incidents est de 4 heures ouvrées.", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 31.467639207839966}
+{"question": "Qui est le responsable technique chez Lumière Data ?", "answer": "Antoine Morel", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 35.44727182388306}
+{"question": "Quel est le taux de précision visé ?", "answer": "85 %", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.961525201797485}
+{"question": "Combien de documents de test seront préparés ?", "answer": "300", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.443798542022705}
+{"question": "Combien de jours durera la formation des utilisateurs ?", "answer": "2 jours", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 18.758217811584473}
+{"question": "Quel outil sera utilisé pour suivre les tâches ?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 28.92357301712036}
+{"question": "À combien sont plafonnés les frais de déplacement par mission ?", "answer": "1 500 euros", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 30.209396839141846}
+{"question": "Quelle est la date de signature du contrat ?", "answer": "1er décembre", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 31.27411913871765}
+{"question": "Combien de langues le système prend-il en charge ?", "answer": "3", "citations": [], "attempts": 1, "latency_s": 27.12876033782959}
+{"question": "Quel règlement les données respectent-elles ?", "answer": "Le RGPD", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 26.61941123008728}
+{"question": "Où aura lieu l'atelier de lancement ?", "answer": "Beyrouth", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 8.482094764709473}
+{"question": "Quelle sera la fréquence des rapports ?", "answer": "mensuelle", "citations": [], "attempts": 1, "latency_s": 29.97175621986389}
+{"question": "Quelle pénalité s'applique en cas de retard ?", "answer": "En cas de retard, une pénalité de 2 % s'applique par semaine.", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 20.971073150634766}
