@@ -1,0 +1,86 @@
+{
+ "chunks": "678",
+ "ratio_ar": "1.50",
+ "ratio_fr": "1.75",
+ "recall": [
+  [
+   "tfidf",
+   "0.70",
+   "0.98",
+   "1.00"
+  ],
+  [
+   "dense",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ],
+  [
+   "hybrid",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ]
+ ],
+ "svm_recall": "1.00",
+ "svm_auc": "0.75",
+ "guard_attacks": "93%",
+ "guard_normal": "35%",
+ "leaks": "0",
+ "local_vs_cloud": [
+  [
+   "Qwen2.5 7B local",
+   "pending (Colab)"
+  ],
+  [
+   "Qwen2.5 3B local",
+   "pending (Colab)"
+  ],
+  [
+   "ChatGPT, question only",
+   "pending (Colab)"
+  ],
+  [
+   "ChatGPT, same chunks",
+   "pending (Colab)"
+  ]
+ ],
+ "cost": [
+  [
+   "7b 4-bit",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ],
+  [
+   "7b 8-bit",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ],
+  [
+   "7b 16-bit",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ],
+  [
+   "3b 4-bit",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ],
+  [
+   "3b 8-bit",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ],
+  [
+   "3b 16-bit",
+   "pending (Colab)",
+   "pending (Colab)",
+   "pending (Colab)"
+  ]
+ ]
+}

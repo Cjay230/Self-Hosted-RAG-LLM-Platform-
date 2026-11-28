@@ -1,0 +1,11 @@
+experiment,setting,metric,value,notes
+PCA Recall@5,384 dims,Recall@5,0.95,TF-IDF + SVD(384) stand-in
+PCA Recall@5,256 dims,Recall@5,0.95,TF-IDF + SVD(384) stand-in
+PCA Recall@5,128 dims,Recall@5,0.7333,TF-IDF + SVD(384) stand-in
+PCA Recall@5,64 dims,Recall@5,0.55,TF-IDF + SVD(384) stand-in
+PCA Recall@5,32 dims,Recall@5,0.3833,TF-IDF + SVD(384) stand-in
+near-duplicate removal,TF-IDF + SVD(384) stand-in,chunks removed,8,
+near-duplicate removal,TF-IDF retrieval,Recall@5 before,1.0,
+near-duplicate removal,TF-IDF retrieval,Recall@5 after,1.0,
+K-means topics,TF-IDF + SVD(384) stand-in,topics,10,
+MobileNetV2 page type,frozen + fine-tuned top blocks,validation accuracy,,pending: run in Colab

@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/audio/
+data/vision/
+*.gguf
+models/
+logs/
+.ipynb_checkpoints/
+.DS_Store
+.env

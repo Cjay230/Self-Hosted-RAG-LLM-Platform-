@@ -1,0 +1,3 @@
+experiment,setting,metric,value,notes
+unanswerable questions,qwen2.5:7b,refusal rate,,pending: run in Colab
+"unanswerable questions, citations in prose (before)",qwen2.5:3b,refusal rate,0.95,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"

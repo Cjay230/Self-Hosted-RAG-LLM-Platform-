@@ -1,0 +1,16 @@
+IT security review
+Date: 2026-10-12
+Language: en
+
+Sami Aoun: This is the monthly IT security review. I am Sami Aoun, IT manager.
+Nour Hamdan: And I am Nour Hamdan, the security officer. First item, passwords.
+Nour Hamdan: From next month, passwords must be changed every 90 days, and the minimum length goes up to 14 characters.
+Sami Aoun: The phishing test from September had a click rate of 12 percent, which is too high.
+Nour Hamdan: We will repeat the training in November for everyone who clicked.
+Omar Khoury: What about the laptops?
+Sami Aoun: We have 48 laptops in the company, and all of them must have full disk encryption by 30 November.
+Omar Khoury: Engineering laptops first, please, they hold the client data.
+Nour Hamdan: Agreed. For remote access we are moving the VPN to WireGuard, replacing the old OpenVPN setup.
+Rania Haddad: When is the next incident response drill?
+Nour Hamdan: The incident response drill is on 4 December. Sami will prepare the ransomware scenario.
+Sami Aoun: I will circulate the scenario a week before. Meeting closed.

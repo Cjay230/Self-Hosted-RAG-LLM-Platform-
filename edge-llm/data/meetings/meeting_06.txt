@@ -1,0 +1,24 @@
+Réunion de partenariat avec Lumière Data
+Date: 2026-11-09
+Language: fr
+
+Claire Dubois: Bonjour à tous. Je suis Claire Dubois, directrice de Lumière Data à Paris.
+Claire Dubois: Le montant du partenariat est de 60 000 euros pour la première année.
+Rania Haddad: Merci. Quelle est la durée de la phase pilote ?
+Claire Dubois: La phase pilote durera 6 mois, à partir de la signature.
+Antoine Morel: Je suis Antoine Morel, responsable technique chez Lumière Data. Le serveur sera hébergé à Marseille.
+Antoine Morel: Nous détacherons 2 ingénieurs à temps plein sur le projet.
+Claire Dubois: La réunion de suivi aura lieu le 16 décembre, en visioconférence.
+Omar Khoury: Les rapports mensuels seront rédigés en anglais pour toute l'équipe.
+Antoine Morel: Le délai de réponse aux incidents est de 4 heures ouvrées.
+Claire Dubois: Le taux de précision visé est de 85 % sur les questions de test.
+Antoine Morel: Nous préparerons un jeu de 300 documents de test.
+Rania Haddad: La formation des utilisateurs durera 2 jours.
+Antoine Morel: Nous suivrons les tâches dans Jira.
+Claire Dubois: Les frais de déplacement sont plafonnés à 1 500 euros par mission.
+Claire Dubois: La date de signature du contrat est le 1er décembre.
+Omar Khoury: Le système prend en charge 3 langues : arabe, anglais et français.
+Claire Dubois: Toutes les données respectent le RGPD.
+Antoine Morel: L'atelier de lancement aura lieu à Beyrouth.
+Claire Dubois: La fréquence des rapports sera mensuelle.
+Claire Dubois: En cas de retard, une pénalité de 2 % s'applique par semaine.

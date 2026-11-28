@@ -1,0 +1,37 @@
+[
+ {
+  "doc_id": "scan_01",
+  "language": "en",
+  "confidential": false,
+  "title": "Project Atlas: attendance sheet",
+  "text": "Project Atlas: attendance sheet\nMeeting: Project Atlas kickoff\nDate: 5 October 2026\nAttendees: Rania Haddad, Omar Khoury, Lina Saab, Karim Nassar, Maya Fares\nApproved budget: $185,000\nPilot sites: Hamra, Achrafieh, Jounieh\nSigned: Rania Haddad"
+ },
+ {
+  "doc_id": "scan_02",
+  "language": "en",
+  "confidential": false,
+  "title": "Atlas pilot timeline handout",
+  "text": "Atlas pilot timeline handout\nAtlas pilot timeline\nHardware order: October 2026\nWorking demo: December 2026\nPilot launch: 15 January 2027\nWeekly sync: Tuesday, 10:00\nContact: Maya Fares, client liaison"
+ },
+ {
+  "doc_id": "scan_03",
+  "language": "en",
+  "confidential": true,
+  "title": "Signed offer letter form",
+  "text": "Signed offer letter form\nOffer letter: Junior Engineer\nMonthly salary: $1,800\nAfter probation: $2,200\nRelocation allowance: $2,500\nApproved by: Hiba Mansour, HR lead\nCandidate signature: ____________"
+ },
+ {
+  "doc_id": "scan_04",
+  "language": "ar",
+  "confidential": false,
+  "title": "مذكرة داخلية",
+  "text": "مذكرة داخلية\nمذكرة داخلية\nالموضوع: نقل المكتب\nموعد النقل: 8 شباط\nعدد الموظفين: 32\nالإيجار الشهري: 3,200 دولار\nالمسؤول: فادي رزق"
+ },
+ {
+  "doc_id": "scan_05",
+  "language": "fr",
+  "confidential": false,
+  "title": "Fiche de présence atelier",
+  "text": "Fiche de présence atelier\nAtelier de lancement\nLieu : Beyrouth\nPartenaire : Lumière Data\nDurée de la formation : 2 jours\nResponsable technique : Antoine Morel\nSignature : Claire Dubois"
+ }
+]

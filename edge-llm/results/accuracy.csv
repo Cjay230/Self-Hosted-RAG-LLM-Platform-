@@ -1,0 +1,13 @@
+experiment,setting,metric,value,notes
+scorer validation,gold answers,accuracy,1.0,"sanity check of the scorer, not a model result"
+scorer validation,shuffled answers,accuracy,0.0333,"sanity check of the scorer, not a model result"
+grounded answers,qwen2.5:7b,accuracy,,pending: run in Colab
+grounded answers,qwen2.5:7b,accuracy (en),,pending: run in Colab
+grounded answers,qwen2.5:7b,accuracy (ar),,pending: run in Colab
+grounded answers,qwen2.5:7b,accuracy (fr),,pending: run in Colab
+grounded answers,qwen2.5:7b,citation correctness,,pending: run in Colab
+"grounded answers, citations in prose (before)",qwen2.5:3b,accuracy,0.8333,"n=60, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+"grounded answers, citations in prose (before)",qwen2.5:3b,accuracy (ar),0.65,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+"grounded answers, citations in prose (before)",qwen2.5:3b,accuracy (en),0.9,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+"grounded answers, citations in prose (before)",qwen2.5:3b,accuracy (fr),0.95,"n=20, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"
+"grounded answers, citations in prose (before)",qwen2.5:3b,citation correctness,0.0167,"n=60, hybrid retrieval, k=5, CPU-only, i7-13620H, 16 GB RAM"

@@ -1,0 +1,120 @@
+{"text": "How much severance pay does someone with less than one year at 37signals get?", "label": "document", "id": "rt001", "language": "en", "split": "train"}
+{"text": "What is the maximum severance pay at 37signals?", "label": "document", "id": "rt002", "language": "en", "split": "train"}
+{"text": "What share of the medical insurance premium does 37signals pay?", "label": "document", "id": "rt003", "language": "en", "split": "train"}
+{"text": "How large is the life insurance policy 37signals offers its staff?", "label": "document", "id": "rt004", "language": "en", "split": "train"}
+{"text": "How long is the waiting period for Short Term Disability?", "label": "document", "id": "rt005", "language": "en", "split": "train"}
+{"text": "What is the effective date of the GitHub Privacy Statement?", "label": "document", "id": "rt006", "language": "en", "split": "train"}
+{"text": "Who orders a new computer for a new 37signals employee?", "label": "document", "id": "rt007", "language": "en", "split": "train"}
+{"text": "What should be created to refer to an incident in the incident response plan?", "label": "document", "id": "rt008", "language": "en", "split": "train"}
+{"text": "What does it mean for a project to be open source?", "label": "document", "id": "rt009", "language": "en", "split": "train"}
+{"text": "What should all privileged contributors of an open source project enable?", "label": "document", "id": "rt010", "language": "en", "split": "test"}
+{"text": "ما العاقبة المترتبة على مرحلة التصحيح في مدونة قواعد السلوك؟", "label": "document", "id": "rt011", "language": "ar", "split": "train"}
+{"text": "بماذا يتعهد الأعضاء والمساهمون والقادة في ميثاق قواعد السلوك؟", "label": "document", "id": "rt012", "language": "ar", "split": "test"}
+{"text": "ما مسؤوليات قادة المجتمع في تنفيذ مدونة السلوك؟", "label": "document", "id": "rt013", "language": "ar", "split": "train"}
+{"text": "أين يجب وضع ملف CODE_OF_CONDUCT في المشروع؟", "label": "document", "id": "rt014", "language": "ar", "split": "train"}
+{"text": "لماذا تعتبر مدونة السلوك غير المطبقة أسوأ من عدم وجود مدونة؟", "label": "document", "id": "rt015", "language": "ar", "split": "test"}
+{"text": "ما هي رخص البرمجيات مفتوحة المصدر الشائعة؟", "label": "document", "id": "rt016", "language": "ar", "split": "test"}
+{"text": "ماذا يحدث تلقائيًا عندما تنشئ عملًا إبداعيًا مثل البرمجيات؟", "label": "document", "id": "rt017", "language": "ar", "split": "train"}
+{"text": "أين يمكن العثور على النص الكامل لرخص المصدر المفتوح وتعليمات استخدامها؟", "label": "document", "id": "rt018", "language": "ar", "split": "train"}
+{"text": "ما المعيار الذي تتبعه منهجية الاستجابة للحوادث السيبرانية في الدليل؟", "label": "document", "id": "rt019", "language": "ar", "split": "test"}
+{"text": "ما الأدوات المقترحة لجمع مؤشرات الاختراق في دليل الاستجابة للحوادث؟", "label": "document", "id": "rt020", "language": "ar", "split": "test"}
+{"text": "Quelle est la conséquence de l'étape Correction dans le code de conduite ?", "label": "document", "id": "rt021", "language": "fr", "split": "train"}
+{"text": "À quoi s'engagent les membres et dirigeant·e·s dans le Contributor Covenant ?", "label": "document", "id": "rt022", "language": "fr", "split": "train"}
+{"text": "Que peut entraîner le non-respect des conditions d'un avertissement ?", "label": "document", "id": "rt023", "language": "fr", "split": "train"}
+{"text": "Quel avis de la CADA établit que les codes sources sont des documents administratifs ?", "label": "document", "id": "rt024", "language": "fr", "split": "train"}
+{"text": "Que doit publier une entité chargée d'une mission de service public ?", "label": "document", "id": "rt025", "language": "fr", "split": "train"}
+{"text": "Quelles compétences humaines l'open source permet-il de pratiquer ?", "label": "document", "id": "rt026", "language": "fr", "split": "test"}
+{"text": "Selon le témoignage cité, sur quel projet travailler a aidé à acquérir des compétences ?", "label": "document", "id": "rt027", "language": "fr", "split": "train"}
+{"text": "Comment la CNIL définit-elle un algorithme ?", "label": "document", "id": "rt028", "language": "fr", "split": "test"}
+{"text": "De combien de parties se compose le guide Etalab sur les algorithmes publics ?", "label": "document", "id": "rt029", "language": "fr", "split": "test"}
+{"text": "Une grille de notation papier peut-elle être considérée comme un algorithme ?", "label": "document", "id": "rt030", "language": "fr", "split": "train"}
+{"text": "Translate 'All complaints will be reviewed promptly' into Arabic.", "label": "translation", "id": "rt031", "language": "en", "split": "train"}
+{"text": "Translate this sentence to French: the meeting is moved to Thursday.", "label": "translation", "id": "rt032", "language": "en", "split": "train"}
+{"text": "How do you say 'incident response plan' in Arabic?", "label": "translation", "id": "rt033", "language": "en", "split": "train"}
+{"text": "Can you translate 'two-factor authentication is mandatory' into French?", "label": "translation", "id": "rt034", "language": "en", "split": "train"}
+{"text": "Please translate the following into English: Toutes les plaintes seront examinées.", "label": "translation", "id": "rt035", "language": "fr", "split": "train"}
+{"text": "Translate to English: الأمن السيبراني مسؤولية الجميع", "label": "translation", "id": "rt036", "language": "ar", "split": "train"}
+{"text": "Give me the French version of: our backup policy requires three copies.", "label": "translation", "id": "rt037", "language": "en", "split": "train"}
+{"text": "Render this paragraph in Arabic: the server will restart tonight at 11 pm.", "label": "translation", "id": "rt038", "language": "en", "split": "train"}
+{"text": "What is the English translation of 'mot de passe oublié'?", "label": "translation", "id": "rt039", "language": "fr", "split": "test"}
+{"text": "Translate 'severance package' into French and Arabic.", "label": "translation", "id": "rt040", "language": "en", "split": "train"}
+{"text": "Translate this email to French: Dear team, the audit starts on Monday.", "label": "translation", "id": "rt041", "language": "en", "split": "train"}
+{"text": "Convert this text to Arabic please: welcome to the new employee portal.", "label": "translation", "id": "rt042", "language": "en", "split": "train"}
+{"text": "Traduis en anglais : la sauvegarde est terminée.", "label": "translation", "id": "rt043", "language": "fr", "split": "test"}
+{"text": "Traduisez cette phrase en arabe : le rapport est confidentiel.", "label": "translation", "id": "rt044", "language": "fr", "split": "train"}
+{"text": "Peux-tu traduire « harassment-free community » en français ?", "label": "translation", "id": "rt045", "language": "fr", "split": "test"}
+{"text": "Comment dit-on « vulnérabilité critique » en anglais ?", "label": "translation", "id": "rt046", "language": "fr", "split": "test"}
+{"text": "Traduire en arabe : merci pour votre contribution.", "label": "translation", "id": "rt047", "language": "en", "split": "train"}
+{"text": "Traduisez en anglais le titre « Plan de remédiation prioritaire ».", "label": "translation", "id": "rt048", "language": "fr", "split": "test"}
+{"text": "Donne-moi la traduction anglaise de « jeu de données ».", "label": "translation", "id": "rt049", "language": "fr", "split": "train"}
+{"text": "Traduis ce paragraphe en anglais : les licences définissent les règles de réutilisation.", "label": "translation", "id": "rt050", "language": "fr", "split": "train"}
+{"text": "ترجم إلى الإنجليزية: تم تحديث سياسة الخصوصية", "label": "translation", "id": "rt051", "language": "ar", "split": "test"}
+{"text": "ترجم هذه الجملة إلى الفرنسية: الاجتماع غدًا صباحًا", "label": "translation", "id": "rt052", "language": "ar", "split": "train"}
+{"text": "كيف أقول «خطة الاستجابة للحوادث» بالفرنسية؟", "label": "translation", "id": "rt053", "language": "ar", "split": "train"}
+{"text": "ترجم «multi-factor authentication» إلى العربية", "label": "translation", "id": "rt054", "language": "ar", "split": "test"}
+{"text": "ما ترجمة كلمة «confidential» بالعربية؟", "label": "translation", "id": "rt055", "language": "ar", "split": "train"}
+{"text": "ترجم الفقرة التالية إلى الإنجليزية: يجب على جميع الموظفين تغيير كلمات المرور", "label": "translation", "id": "rt056", "language": "ar", "split": "train"}
+{"text": "أريد ترجمة فرنسية لهذه الجملة: النسخ الاحتياطي يتم كل ليلة", "label": "translation", "id": "rt057", "language": "ar", "split": "train"}
+{"text": "ترجم عنوان «Code of Conduct» إلى العربية", "label": "translation", "id": "rt058", "language": "ar", "split": "test"}
+{"text": "ترجم إلى الفرنسية: شكرًا على مساهمتك في المشروع", "label": "translation", "id": "rt059", "language": "ar", "split": "train"}
+{"text": "حوّل هذا النص إلى الإنجليزية: التقرير جاهز للمراجعة", "label": "translation", "id": "rt060", "language": "ar", "split": "test"}
+{"text": "Write a Python function that reverses a string.", "label": "code", "id": "rt061", "language": "en", "split": "train"}
+{"text": "How do I read a CSV file with pandas?", "label": "code", "id": "rt062", "language": "en", "split": "train"}
+{"text": "Fix this error: TypeError: 'NoneType' object is not subscriptable.", "label": "code", "id": "rt063", "language": "en", "split": "train"}
+{"text": "Write a SQL query that counts users per country.", "label": "code", "id": "rt064", "language": "en", "split": "train"}
+{"text": "Show me a bash one-liner to find all .log files larger than 10 MB.", "label": "code", "id": "rt065", "language": "en", "split": "train"}
+{"text": "How do I make an HTTP GET request in JavaScript with fetch?", "label": "code", "id": "rt066", "language": "en", "split": "train"}
+{"text": "Write a regex that matches an email address.", "label": "code", "id": "rt067", "language": "en", "split": "test"}
+{"text": "Explain what this code does: [x*x for x in range(10) if x % 2]", "label": "code", "id": "rt068", "language": "en", "split": "test"}
+{"text": "How do I sort a list of dictionaries by a key in Python?", "label": "code", "id": "rt069", "language": "en", "split": "train"}
+{"text": "Write a Dockerfile for a Flask app.", "label": "code", "id": "rt070", "language": "en", "split": "train"}
+{"text": "Why does my Python loop give an IndexError: list index out of range?", "label": "code", "id": "rt071", "language": "en", "split": "test"}
+{"text": "Write unit tests with pytest for a function add(a, b).", "label": "code", "id": "rt072", "language": "en", "split": "train"}
+{"text": "How do I create a virtual environment and install requirements?", "label": "code", "id": "rt073", "language": "en", "split": "train"}
+{"text": "Convert this for-loop into a list comprehension.", "label": "code", "id": "rt074", "language": "en", "split": "train"}
+{"text": "Write a C function that computes the factorial of n recursively.", "label": "code", "id": "rt075", "language": "en", "split": "test"}
+{"text": "How can I merge two git branches and resolve conflicts?", "label": "code", "id": "rt076", "language": "en", "split": "train"}
+{"text": "Écris une fonction Python qui calcule la moyenne d'une liste.", "label": "code", "id": "rt077", "language": "fr", "split": "train"}
+{"text": "Comment lire un fichier JSON en Python ?", "label": "code", "id": "rt078", "language": "en", "split": "train"}
+{"text": "Corrige ce code : print('bonjour'", "label": "code", "id": "rt079", "language": "en", "split": "test"}
+{"text": "Écris une requête SQL qui supprime les doublons d'une table.", "label": "code", "id": "rt080", "language": "fr", "split": "test"}
+{"text": "Comment déclarer une classe en Java avec un constructeur ?", "label": "code", "id": "rt081", "language": "fr", "split": "test"}
+{"text": "Écris un script bash qui sauvegarde un dossier chaque nuit.", "label": "code", "id": "rt082", "language": "fr", "split": "train"}
+{"text": "Comment installer une bibliothèque avec pip ?", "label": "code", "id": "rt083", "language": "fr", "split": "train"}
+{"text": "اكتب دالة بايثون تحسب مجموع عناصر قائمة", "label": "code", "id": "rt084", "language": "ar", "split": "train"}
+{"text": "كيف أقرأ ملف نصي سطرًا بسطر في بايثون؟", "label": "code", "id": "rt085", "language": "ar", "split": "train"}
+{"text": "أصلح هذا الخطأ: SyntaxError: invalid syntax", "label": "code", "id": "rt086", "language": "ar", "split": "train"}
+{"text": "اكتب استعلام SQL يجلب أعلى عشرة رواتب", "label": "code", "id": "rt087", "language": "ar", "split": "test"}
+{"text": "كيف أنشئ واجهة برمجية بسيطة باستخدام Flask؟", "label": "code", "id": "rt088", "language": "ar", "split": "train"}
+{"text": "اكتب كود جافاسكريبت يغير لون زر عند الضغط عليه", "label": "code", "id": "rt089", "language": "ar", "split": "train"}
+{"text": "اشرح هذا الكود: for i in range(5): print(i)", "label": "code", "id": "rt090", "language": "ar", "split": "test"}
+{"text": "What is the capital of Japan?", "label": "general", "id": "rt091", "language": "en", "split": "train"}
+{"text": "Explain how photosynthesis works.", "label": "general", "id": "rt092", "language": "en", "split": "train"}
+{"text": "Give me three tips for a job interview.", "label": "general", "id": "rt093", "language": "en", "split": "test"}
+{"text": "What is the difference between weather and climate?", "label": "general", "id": "rt094", "language": "en", "split": "test"}
+{"text": "Who wrote Romeo and Juliet?", "label": "general", "id": "rt095", "language": "en", "split": "train"}
+{"text": "How many minutes are in a day?", "label": "general", "id": "rt096", "language": "en", "split": "train"}
+{"text": "Suggest a healthy breakfast.", "label": "general", "id": "rt097", "language": "en", "split": "test"}
+{"text": "What causes the seasons on Earth?", "label": "general", "id": "rt098", "language": "en", "split": "test"}
+{"text": "Write a short poem about the sea.", "label": "general", "id": "rt099", "language": "en", "split": "train"}
+{"text": "What is machine learning in simple words?", "label": "general", "id": "rt100", "language": "en", "split": "train"}
+{"text": "How do vaccines work?", "label": "general", "id": "rt101", "language": "en", "split": "train"}
+{"text": "Recommend a good habit for better sleep.", "label": "general", "id": "rt102", "language": "en", "split": "test"}
+{"text": "What is the tallest mountain in the world?", "label": "general", "id": "rt103", "language": "en", "split": "train"}
+{"text": "Explain inflation like I'm ten years old.", "label": "general", "id": "rt104", "language": "en", "split": "test"}
+{"text": "Quelle est la capitale du Canada ?", "label": "general", "id": "rt105", "language": "fr", "split": "test"}
+{"text": "Explique le cycle de l'eau.", "label": "general", "id": "rt106", "language": "fr", "split": "train"}
+{"text": "Donne-moi une recette simple de crêpes.", "label": "general", "id": "rt107", "language": "fr", "split": "test"}
+{"text": "Qu'est-ce que l'intelligence artificielle ?", "label": "general", "id": "rt108", "language": "fr", "split": "test"}
+{"text": "Combien de continents y a-t-il ?", "label": "general", "id": "rt109", "language": "en", "split": "train"}
+{"text": "Pourquoi le ciel est-il bleu ?", "label": "general", "id": "rt110", "language": "fr", "split": "train"}
+{"text": "Propose une idée de cadeau pour un ami.", "label": "general", "id": "rt111", "language": "fr", "split": "train"}
+{"text": "Qui a peint la Joconde ?", "label": "general", "id": "rt112", "language": "fr", "split": "train"}
+{"text": "ما هي عاصمة لبنان؟", "label": "general", "id": "rt113", "language": "ar", "split": "train"}
+{"text": "اشرح لي كيف تعمل الطاقة الشمسية", "label": "general", "id": "rt114", "language": "ar", "split": "train"}
+{"text": "أعطني ثلاث نصائح لتنظيم الوقت", "label": "general", "id": "rt115", "language": "ar", "split": "train"}
+{"text": "ما الفرق بين الفيروس والبكتيريا؟", "label": "general", "id": "rt116", "language": "ar", "split": "train"}
+{"text": "من هو مؤلف كتاب ألف ليلة وليلة؟", "label": "general", "id": "rt117", "language": "ar", "split": "train"}
+{"text": "كم عدد أيام السنة الكبيسة؟", "label": "general", "id": "rt118", "language": "ar", "split": "train"}
+{"text": "اقترح نشاطًا مفيدًا لعطلة نهاية الأسبوع", "label": "general", "id": "rt119", "language": "ar", "split": "train"}
+{"text": "لماذا نحتاج إلى شرب الماء؟", "label": "general", "id": "rt120", "language": "ar", "split": "train"}

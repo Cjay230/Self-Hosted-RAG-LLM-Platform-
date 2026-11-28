@@ -1,0 +1,16 @@
+Operations and office move
+Date: 2026-11-02
+Language: en+ar
+
+Fadi Rizk: مرحباً جميعاً. أنا فادي رزق، مدير العمليات. Let us start with equipment.
+Fadi Rizk: ميزانية المعدات لهذا الفصل 22,000 دولار، تشمل الشاشات والكراسي والشبكة.
+Sami Aoun: The power cuts are a problem for the servers.
+Fadi Rizk: المولد يعمل 6 ساعات يومياً حالياً، وسنضيف بطاريات للخوادم.
+Sami Aoun: سننتقل إلى مزود الإنترنت IDM لأنه أكثر استقراراً.
+Sami Aoun: سرعة الخط الجديد 200 ميغابت في الثانية.
+Fadi Rizk: موعد نقل المكتب هو 8 شباط، إلى الطابق الرابع في المبنى الجديد.
+Fadi Rizk: المكتب الجديد يتسع لـ 32 موظفاً.
+Lina Saab: تكلفة الإيجار الشهري 3,200 دولار، أي أقل من المكتب الحالي.
+Fadi Rizk: لينا صعب هي مسؤولة المشتريات لكل طلبات المعدات.
+Sami Aoun: And the new servers come with a warranty of 3 years. فترة الضمان 3 سنوات.
+Fadi Rizk: Action item: Sami يرسل قائمة المعدات قبل نهاية الأسبوع.

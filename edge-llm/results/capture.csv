@@ -1,0 +1,12 @@
+experiment,setting,metric,value,notes
+whisper WER,meeting_01,WER (en),,pending: run in Colab
+whisper WER,meeting_02,WER (en),,pending: run in Colab
+whisper WER,meeting_03,WER (en),,pending: run in Colab
+whisper WER,meeting_04,WER (en+ar),,pending: run in Colab
+whisper WER,meeting_05,WER (en+ar),,pending: run in Colab
+whisper WER,meeting_06,WER (fr),,pending: run in Colab
+EasyOCR CER,scan_01,CER (en),0.0429,
+EasyOCR CER,scan_02,CER (en),0.0058,
+EasyOCR CER,scan_03,CER (en),0.1264,
+EasyOCR CER,scan_04,CER (ar),0.0,
+EasyOCR CER,scan_05,CER (fr),0.3484,

@@ -1,0 +1,370 @@
+{
+ "meeting_01": {
+  "date": "2026-10-05",
+  "language": "en",
+  "confidential": false,
+  "title": "Project Atlas kickoff",
+  "lines": [
+   [
+    "Rania Haddad",
+    "Good morning everyone. I am Rania Haddad, project director for Atlas, and this is our kickoff meeting."
+   ],
+   [
+    "Rania Haddad",
+    "Atlas is the offline document assistant we are building for the municipality pilot. The approved budget for Atlas is $185,000 for the first year."
+   ],
+   [
+    "Lina Saab",
+    "Finance confirmed that figure on Friday. The budget covers salaries, hardware and the pilot travel."
+   ],
+   [
+    "Omar Khoury",
+    "On hardware, I propose we buy two RTX 4090 cards at $1,900 each, so the GPU line is $3,800 in total."
+   ],
+   [
+    "Rania Haddad",
+    "Approved. Omar, you are lead engineer, so the hardware order is yours."
+   ],
+   [
+    "Karim Nassar",
+    "I can own the data pipeline, from scanning to the search index."
+   ],
+   [
+    "Rania Haddad",
+    "Good. Karim Nassar owns the data pipeline. The pilot will run at 3 sites: Hamra, Achrafieh and Jounieh."
+   ],
+   [
+    "Maya Fares",
+    "The client asked for the pilot launch on 15 January 2027, so we need a working demo before the holidays."
+   ],
+   [
+    "Rania Haddad",
+    "Then we keep a weekly sync every Tuesday at ten. Maya, please send the client the timeline by Thursday."
+   ],
+   [
+    "Maya Fares",
+    "I will send it by Thursday."
+   ],
+   [
+    "Omar Khoury",
+    "One risk: the cards may take three weeks to arrive."
+   ],
+   [
+    "Rania Haddad",
+    "Noted as an open question. Let us close here. Thank you all."
+   ]
+  ]
+ },
+ "meeting_02": {
+  "date": "2026-10-12",
+  "language": "en",
+  "confidential": false,
+  "title": "IT security review",
+  "lines": [
+   [
+    "Sami Aoun",
+    "This is the monthly IT security review. I am Sami Aoun, IT manager."
+   ],
+   [
+    "Nour Hamdan",
+    "And I am Nour Hamdan, the security officer. First item, passwords."
+   ],
+   [
+    "Nour Hamdan",
+    "From next month, passwords must be changed every 90 days, and the minimum length goes up to 14 characters."
+   ],
+   [
+    "Sami Aoun",
+    "The phishing test from September had a click rate of 12 percent, which is too high."
+   ],
+   [
+    "Nour Hamdan",
+    "We will repeat the training in November for everyone who clicked."
+   ],
+   [
+    "Omar Khoury",
+    "What about the laptops?"
+   ],
+   [
+    "Sami Aoun",
+    "We have 48 laptops in the company, and all of them must have full disk encryption by 30 November."
+   ],
+   [
+    "Omar Khoury",
+    "Engineering laptops first, please, they hold the client data."
+   ],
+   [
+    "Nour Hamdan",
+    "Agreed. For remote access we are moving the VPN to WireGuard, replacing the old OpenVPN setup."
+   ],
+   [
+    "Rania Haddad",
+    "When is the next incident response drill?"
+   ],
+   [
+    "Nour Hamdan",
+    "The incident response drill is on 4 December. Sami will prepare the ransomware scenario."
+   ],
+   [
+    "Sami Aoun",
+    "I will circulate the scenario a week before. Meeting closed."
+   ]
+  ]
+ },
+ "meeting_03": {
+  "date": "2026-10-19",
+  "language": "en",
+  "confidential": true,
+  "title": "Hiring plan (confidential)",
+  "lines": [
+   [
+    "Hiba Mansour",
+    "I am Hiba Mansour, HR lead. This meeting is confidential because it covers salaries."
+   ],
+   [
+    "Rania Haddad",
+    "How many roles are we opening?"
+   ],
+   [
+    "Hiba Mansour",
+    "We have 4 open positions: two junior engineers, one data annotator and one project coordinator."
+   ],
+   [
+    "Lina Saab",
+    "The salary band for a junior engineer is $1,800 per month, rising to $2,200 after probation."
+   ],
+   [
+    "Hiba Mansour",
+    "Each candidate meets an interview panel of 3 people: Rania, Omar and myself."
+   ],
+   [
+    "Rania Haddad",
+    "Candidates from outside Beirut should get help with moving."
+   ],
+   [
+    "Lina Saab",
+    "We can offer a relocation allowance of $2,500, paid once."
+   ],
+   [
+    "Hiba Mansour",
+    "The job ads go live on 1 November on LinkedIn and the AUB career portal."
+   ],
+   [
+    "Rania Haddad",
+    "Decision: we hire the two engineers before the pilot starts."
+   ],
+   [
+    "Hiba Mansour",
+    "Action item for me: draft the offer letter template by next Monday."
+   ]
+  ]
+ },
+ "meeting_04": {
+  "date": "2026-10-26",
+  "language": "en+ar",
+  "confidential": false,
+  "title": "Client meeting with the municipality",
+  "lines": [
+   [
+    "Maya Fares",
+    "Welcome. We will mix English and Arabic today, whatever is easier for everyone."
+   ],
+   [
+    "Ziad Karam",
+    "شكراً. أنا زياد كرم، ممثل البلدية ومسؤول قسم المعلوماتية."
+   ],
+   [
+    "Ziad Karam",
+    "سيشارك في المشروع خمس بلديات، أي 5 بلديات في المرحلة الأولى."
+   ],
+   [
+    "Rania Haddad",
+    "Great. And the contract length?"
+   ],
+   [
+    "Ziad Karam",
+    "مدة العقد 18 شهراً، تبدأ بعد التوقيع مباشرة."
+   ],
+   [
+    "Lina Saab",
+    "قيمة الدفعة الأولى 40,000 دولار، تُدفع عند تسليم النسخة التجريبية."
+   ],
+   [
+    "Ziad Karam",
+    "نحتاج التقرير الأول في 20 كانون الأول، قبل عطلة الأعياد."
+   ],
+   [
+    "Maya Fares",
+    "What language should the interface use?"
+   ],
+   [
+    "Ziad Karam",
+    "لغة الواجهة الأساسية هي العربية، والإنكليزية كلغة ثانية."
+   ],
+   [
+    "Ziad Karam",
+    "نتوقع حوالي 250 مستخدماً من موظفي البلديات."
+   ],
+   [
+    "Omar Khoury",
+    "What uptime do you need?"
+   ],
+   [
+    "Ziad Karam",
+    "نسبة التوفر المطلوبة 99.5 بالمئة خلال ساعات العمل."
+   ],
+   [
+    "Rania Haddad",
+    "مايا فارس ستكتب المواصفات التقنية وترسلها لكم."
+   ],
+   [
+    "Ziad Karam",
+    "ممتاز. الاجتماع القادم في مبنى البلدية في الحمرا."
+   ]
+  ]
+ },
+ "meeting_05": {
+  "date": "2026-11-02",
+  "language": "en+ar",
+  "confidential": false,
+  "title": "Operations and office move",
+  "lines": [
+   [
+    "Fadi Rizk",
+    "مرحباً جميعاً. أنا فادي رزق، مدير العمليات. Let us start with equipment."
+   ],
+   [
+    "Fadi Rizk",
+    "ميزانية المعدات لهذا الفصل 22,000 دولار، تشمل الشاشات والكراسي والشبكة."
+   ],
+   [
+    "Sami Aoun",
+    "The power cuts are a problem for the servers."
+   ],
+   [
+    "Fadi Rizk",
+    "المولد يعمل 6 ساعات يومياً حالياً، وسنضيف بطاريات للخوادم."
+   ],
+   [
+    "Sami Aoun",
+    "سننتقل إلى مزود الإنترنت IDM لأنه أكثر استقراراً."
+   ],
+   [
+    "Sami Aoun",
+    "سرعة الخط الجديد 200 ميغابت في الثانية."
+   ],
+   [
+    "Fadi Rizk",
+    "موعد نقل المكتب هو 8 شباط، إلى الطابق الرابع في المبنى الجديد."
+   ],
+   [
+    "Fadi Rizk",
+    "المكتب الجديد يتسع لـ 32 موظفاً."
+   ],
+   [
+    "Lina Saab",
+    "تكلفة الإيجار الشهري 3,200 دولار، أي أقل من المكتب الحالي."
+   ],
+   [
+    "Fadi Rizk",
+    "لينا صعب هي مسؤولة المشتريات لكل طلبات المعدات."
+   ],
+   [
+    "Sami Aoun",
+    "And the new servers come with a warranty of 3 years. فترة الضمان 3 سنوات."
+   ],
+   [
+    "Fadi Rizk",
+    "Action item: Sami يرسل قائمة المعدات قبل نهاية الأسبوع."
+   ]
+  ]
+ },
+ "meeting_06": {
+  "date": "2026-11-09",
+  "language": "fr",
+  "confidential": false,
+  "title": "Réunion de partenariat avec Lumière Data",
+  "lines": [
+   [
+    "Claire Dubois",
+    "Bonjour à tous. Je suis Claire Dubois, directrice de Lumière Data à Paris."
+   ],
+   [
+    "Claire Dubois",
+    "Le montant du partenariat est de 60 000 euros pour la première année."
+   ],
+   [
+    "Rania Haddad",
+    "Merci. Quelle est la durée de la phase pilote ?"
+   ],
+   [
+    "Claire Dubois",
+    "La phase pilote durera 6 mois, à partir de la signature."
+   ],
+   [
+    "Antoine Morel",
+    "Je suis Antoine Morel, responsable technique chez Lumière Data. Le serveur sera hébergé à Marseille."
+   ],
+   [
+    "Antoine Morel",
+    "Nous détacherons 2 ingénieurs à temps plein sur le projet."
+   ],
+   [
+    "Claire Dubois",
+    "La réunion de suivi aura lieu le 16 décembre, en visioconférence."
+   ],
+   [
+    "Omar Khoury",
+    "Les rapports mensuels seront rédigés en anglais pour toute l'équipe."
+   ],
+   [
+    "Antoine Morel",
+    "Le délai de réponse aux incidents est de 4 heures ouvrées."
+   ],
+   [
+    "Claire Dubois",
+    "Le taux de précision visé est de 85 % sur les questions de test."
+   ],
+   [
+    "Antoine Morel",
+    "Nous préparerons un jeu de 300 documents de test."
+   ],
+   [
+    "Rania Haddad",
+    "La formation des utilisateurs durera 2 jours."
+   ],
+   [
+    "Antoine Morel",
+    "Nous suivrons les tâches dans Jira."
+   ],
+   [
+    "Claire Dubois",
+    "Les frais de déplacement sont plafonnés à 1 500 euros par mission."
+   ],
+   [
+    "Claire Dubois",
+    "La date de signature du contrat est le 1er décembre."
+   ],
+   [
+    "Omar Khoury",
+    "Le système prend en charge 3 langues : arabe, anglais et français."
+   ],
+   [
+    "Claire Dubois",
+    "Toutes les données respectent le RGPD."
+   ],
+   [
+    "Antoine Morel",
+    "L'atelier de lancement aura lieu à Beyrouth."
+   ],
+   [
+    "Claire Dubois",
+    "La fréquence des rapports sera mensuelle."
+   ],
+   [
+    "Claire Dubois",
+    "En cas de retard, une pénalité de 2 % s'applique par semaine."
+   ]
+  ]
+ }
+}

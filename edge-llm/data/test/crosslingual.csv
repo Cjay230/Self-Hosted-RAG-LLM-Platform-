@@ -1,0 +1,16 @@
+id,source_language,question_language,original_question,question,expected_answer,quote,source
+f01,en,ar,What is the approved first-year budget for Project Atlas?,ما هي الميزانية المعتمدة للسنة الأولى لمشروع Atlas؟,"$185,000","The approved budget for Atlas is $185,000",meeting_01
+f05,en,fr,What is the total cost of the GPU line for Atlas?,Quel est le coût total de la ligne GPU pour Atlas ?,"$3,800","the GPU line is $3,800 in total",meeting_01
+f09,en,ar,What was the click rate of the September phishing test?,ما كانت نسبة النقر في اختبار التصيّد الاحتيالي في أيلول؟,12 percent,a click rate of 12 percent,meeting_02
+f13,en,fr,Which VPN is replacing OpenVPN?,Quel VPN remplace OpenVPN ?,WireGuard,moving the VPN to WireGuard,meeting_02
+f17,en,ar,Who is the HR lead?,من يقود قسم الموارد البشرية؟,Hiba Mansour,"I am Hiba Mansour, HR lead",meeting_03
+f21,ar,en,كم عدد البلديات المشاركة في المرحلة الأولى؟,How many municipalities take part in the first phase?,5,أي 5 بلديات في المرحلة الأولى,meeting_04
+f25,ar,fr,متى موعد تسليم التقرير الأول للبلدية؟,Quand le premier rapport doit-il être remis à la municipalité ?,20 كانون الأول,نحتاج التقرير الأول في 20 كانون الأول,meeting_04
+f29,ar,en,من سيكتب المواصفات التقنية؟,Who will write the technical specifications?,مايا فارس,مايا فارس ستكتب المواصفات التقنية,meeting_04
+f33,ar,fr,كم ساعة يعمل المولد يومياً؟,Combien d'heures par jour le générateur fonctionne-t-il ?,6,المولد يعمل 6 ساعات يومياً,meeting_05
+f37,ar,en,كم موظفاً يتسع المكتب الجديد؟,How many employees can the new office hold?,32,المكتب الجديد يتسع لـ 32 موظفاً,meeting_05
+f41,fr,en,Qui est la directrice de Lumière Data ?,Who is the director of Lumière Data?,Claire Dubois,"Je suis Claire Dubois, directrice de Lumière Data",meeting_06
+f45,fr,ar,Combien d'ingénieurs seront détachés sur le projet ?,كم عدد المهندسين الذين سيتم إلحاقهم بالمشروع؟,2,Nous détacherons 2 ingénieurs,meeting_06
+f49,fr,en,Qui est le responsable technique chez Lumière Data ?,Who is the technical lead at Lumière Data?,Antoine Morel,"Je suis Antoine Morel, responsable technique",meeting_06
+f53,fr,ar,Quel outil sera utilisé pour suivre les tâches ?,ما هي الأداة التي ستُستخدم لمتابعة المهام؟,Jira,Nous suivrons les tâches dans Jira,meeting_06
+f57,fr,en,Quel règlement les données respectent-elles ?,Which regulation does the data comply with?,RGPD,Toutes les données respectent le RGPD,meeting_06

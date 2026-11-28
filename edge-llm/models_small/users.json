@@ -1,0 +1,12 @@
+{
+ "manager": {
+  "salt": "b3ce184eeb5bed71a2b3fb8aeaa0e220",
+  "hash": "fe75368eeea204ef2dba3184e2b87fa65b4667d0f2c17b59dad7d5fc95544922",
+  "role": "manager"
+ },
+ "staff": {
+  "salt": "da3e91eb0b58a61e61427133bdbe4644",
+  "hash": "9e97b0a9dd584a4d95153a47ecd3a87f7a1e51805ad9b86fb2fccf0354843426",
+  "role": "staff"
+ }
+}

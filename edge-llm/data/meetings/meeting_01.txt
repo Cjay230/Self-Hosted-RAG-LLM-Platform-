@@ -1,0 +1,16 @@
+Project Atlas kickoff
+Date: 2026-10-05
+Language: en
+
+Rania Haddad: Good morning everyone. I am Rania Haddad, project director for Atlas, and this is our kickoff meeting.
+Rania Haddad: Atlas is the offline document assistant we are building for the municipality pilot. The approved budget for Atlas is $185,000 for the first year.
+Lina Saab: Finance confirmed that figure on Friday. The budget covers salaries, hardware and the pilot travel.
+Omar Khoury: On hardware, I propose we buy two RTX 4090 cards at $1,900 each, so the GPU line is $3,800 in total.
+Rania Haddad: Approved. Omar, you are lead engineer, so the hardware order is yours.
+Karim Nassar: I can own the data pipeline, from scanning to the search index.
+Rania Haddad: Good. Karim Nassar owns the data pipeline. The pilot will run at 3 sites: Hamra, Achrafieh and Jounieh.
+Maya Fares: The client asked for the pilot launch on 15 January 2027, so we need a working demo before the holidays.
+Rania Haddad: Then we keep a weekly sync every Tuesday at ten. Maya, please send the client the timeline by Thursday.
+Maya Fares: I will send it by Thursday.
+Omar Khoury: One risk: the cards may take three weeks to arrive.
+Rania Haddad: Noted as an open question. Let us close here. Thank you all.

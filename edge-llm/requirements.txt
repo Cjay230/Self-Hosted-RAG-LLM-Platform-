@@ -1,0 +1,21 @@
+# Core (laptop and Colab)
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+openpyxl
+pymupdf
+tokenizers
+sacrebleu
+streamlit
+nbformat
+# Retrieval
+sentence-transformers
+faiss-cpu
+# Capture
+openai-whisper
+easyocr
+# Optional: E5/E6 cloud comparison and the optional layer
+openai
+datasets

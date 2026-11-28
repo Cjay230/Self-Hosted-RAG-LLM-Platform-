@@ -1,0 +1,18 @@
+Client meeting with the municipality
+Date: 2026-10-26
+Language: en+ar
+
+Maya Fares: Welcome. We will mix English and Arabic today, whatever is easier for everyone.
+Ziad Karam: شكراً. أنا زياد كرم، ممثل البلدية ومسؤول قسم المعلوماتية.
+Ziad Karam: سيشارك في المشروع خمس بلديات، أي 5 بلديات في المرحلة الأولى.
+Rania Haddad: Great. And the contract length?
+Ziad Karam: مدة العقد 18 شهراً، تبدأ بعد التوقيع مباشرة.
+Lina Saab: قيمة الدفعة الأولى 40,000 دولار، تُدفع عند تسليم النسخة التجريبية.
+Ziad Karam: نحتاج التقرير الأول في 20 كانون الأول، قبل عطلة الأعياد.
+Maya Fares: What language should the interface use?
+Ziad Karam: لغة الواجهة الأساسية هي العربية، والإنكليزية كلغة ثانية.
+Ziad Karam: نتوقع حوالي 250 مستخدماً من موظفي البلديات.
+Omar Khoury: What uptime do you need?
+Ziad Karam: نسبة التوفر المطلوبة 99.5 بالمئة خلال ساعات العمل.
+Rania Haddad: مايا فارس ستكتب المواصفات التقنية وترسلها لكم.
+Ziad Karam: ممتاز. الاجتماع القادم في مبنى البلدية في الحمرا.

@@ -1,0 +1,61 @@
+id,language,question,expected_answer,answer_type,quote,source,confidential
+f01,en,What is the approved first-year budget for Project Atlas?,"$185,000",number,"The approved budget for Atlas is $185,000",meeting_01,False
+f02,en,Who is the project director for Atlas?,Rania Haddad,name,"I am Rania Haddad, project director for Atlas",meeting_01,False
+f03,en,When is the Atlas pilot launch planned?,15 January 2027,keyword,pilot launch on 15 January 2027,meeting_01,False
+f04,en,At how many sites will the Atlas pilot run?,3,number,The pilot will run at 3 sites,meeting_01,False
+f05,en,What is the total cost of the GPU line for Atlas?,"$3,800",number,"the GPU line is $3,800 in total",meeting_01,False
+f06,en,Who owns the Atlas data pipeline?,Karim Nassar,name,Karim Nassar owns the data pipeline,meeting_01,False
+f07,en,On which day is the weekly Atlas sync held?,Tuesday,keyword,weekly sync every Tuesday,meeting_01,False
+f08,en,How often must passwords be changed under the new rule?,every 90 days,number,passwords must be changed every 90 days,meeting_02,False
+f09,en,What was the click rate of the September phishing test?,12 percent,number,a click rate of 12 percent,meeting_02,False
+f10,en,Who is the company's security officer?,Nour Hamdan,name,"I am Nour Hamdan, the security officer",meeting_02,False
+f11,en,By what date must all laptops have full disk encryption?,30 November,keyword,full disk encryption by 30 November,meeting_02,False
+f12,en,How many laptops does the company have?,48,number,We have 48 laptops in the company,meeting_02,False
+f13,en,Which VPN is replacing OpenVPN?,WireGuard,keyword,moving the VPN to WireGuard,meeting_02,False
+f14,en,When is the next incident response drill?,4 December,keyword,The incident response drill is on 4 December,meeting_02,False
+f15,en,How many open positions are in the hiring plan?,4,number,We have 4 open positions,meeting_03,True
+f16,en,What is the monthly salary band for a junior engineer?,"$1,800",number,"The salary band for a junior engineer is $1,800 per month",meeting_03,True
+f17,en,Who is the HR lead?,Hiba Mansour,name,"I am Hiba Mansour, HR lead",meeting_03,True
+f18,en,How many people sit on each interview panel?,3,number,an interview panel of 3 people,meeting_03,True
+f19,en,How much is the relocation allowance?,"$2,500",number,"a relocation allowance of $2,500",meeting_03,True
+f20,en,When do the job ads go live?,1 November,keyword,The job ads go live on 1 November,meeting_03,True
+f21,ar,كم عدد البلديات المشاركة في المرحلة الأولى؟,5,number,أي 5 بلديات في المرحلة الأولى,meeting_04,False
+f22,ar,من هو ممثل البلدية؟,زياد كرم,name,أنا زياد كرم، ممثل البلدية,meeting_04,False
+f23,ar,ما هي مدة العقد مع البلدية؟,18 شهراً,number,مدة العقد 18 شهراً,meeting_04,False
+f24,ar,ما هي قيمة الدفعة الأولى؟,"40,000 دولار",number,"قيمة الدفعة الأولى 40,000 دولار",meeting_04,False
+f25,ar,متى موعد تسليم التقرير الأول للبلدية؟,20 كانون الأول,keyword,نحتاج التقرير الأول في 20 كانون الأول,meeting_04,False
+f26,ar,ما هي لغة الواجهة الأساسية؟,العربية,keyword,لغة الواجهة الأساسية هي العربية,meeting_04,False
+f27,ar,كم عدد المستخدمين المتوقعين من موظفي البلديات؟,250,number,نتوقع حوالي 250 مستخدماً,meeting_04,False
+f28,ar,ما هي نسبة التوفر المطلوبة؟,99.5,number,نسبة التوفر المطلوبة 99.5 بالمئة,meeting_04,False
+f29,ar,من سيكتب المواصفات التقنية؟,مايا فارس,name,مايا فارس ستكتب المواصفات التقنية,meeting_04,False
+f30,ar,أين سيعقد الاجتماع القادم مع البلدية؟,الحمرا,keyword,الاجتماع القادم في مبنى البلدية في الحمرا,meeting_04,False
+f31,ar,من هو مدير العمليات؟,فادي رزق,name,أنا فادي رزق، مدير العمليات,meeting_05,False
+f32,ar,ما هي ميزانية المعدات لهذا الفصل؟,"22,000 دولار",number,"ميزانية المعدات لهذا الفصل 22,000 دولار",meeting_05,False
+f33,ar,كم ساعة يعمل المولد يومياً؟,6,number,المولد يعمل 6 ساعات يومياً,meeting_05,False
+f34,ar,ما هو مزود الإنترنت الجديد؟,IDM,keyword,سننتقل إلى مزود الإنترنت IDM,meeting_05,False
+f35,ar,ما هي سرعة خط الإنترنت الجديد؟,200 ميغابت,number,سرعة الخط الجديد 200 ميغابت,meeting_05,False
+f36,ar,متى موعد نقل المكتب؟,8 شباط,keyword,موعد نقل المكتب هو 8 شباط,meeting_05,False
+f37,ar,كم موظفاً يتسع المكتب الجديد؟,32,number,المكتب الجديد يتسع لـ 32 موظفاً,meeting_05,False
+f38,ar,كم تبلغ تكلفة الإيجار الشهري للمكتب الجديد؟,"3,200 دولار",number,"تكلفة الإيجار الشهري 3,200 دولار",meeting_05,False
+f39,ar,من هي مسؤولة المشتريات؟,لينا صعب,name,لينا صعب هي مسؤولة المشتريات,meeting_05,False
+f40,ar,ما هي فترة الضمان على الخوادم الجديدة؟,3 سنوات,number,فترة الضمان 3 سنوات,meeting_05,False
+f41,fr,Qui est la directrice de Lumière Data ?,Claire Dubois,name,"Je suis Claire Dubois, directrice de Lumière Data",meeting_06,False
+f42,fr,Quel est le montant du partenariat pour la première année ?,60 000 euros,number,Le montant du partenariat est de 60 000 euros,meeting_06,False
+f43,fr,Combien de temps durera la phase pilote ?,6 mois,number,La phase pilote durera 6 mois,meeting_06,False
+f44,fr,Dans quelle ville le serveur sera-t-il hébergé ?,Marseille,keyword,Le serveur sera hébergé à Marseille,meeting_06,False
+f45,fr,Combien d'ingénieurs seront détachés sur le projet ?,2,number,Nous détacherons 2 ingénieurs,meeting_06,False
+f46,fr,Quand aura lieu la réunion de suivi ?,16 décembre,keyword,La réunion de suivi aura lieu le 16 décembre,meeting_06,False
+f47,fr,Dans quelle langue les rapports mensuels seront-ils rédigés ?,anglais,keyword,Les rapports mensuels seront rédigés en anglais,meeting_06,False
+f48,fr,Quel est le délai de réponse aux incidents ?,4 heures,number,Le délai de réponse aux incidents est de 4 heures,meeting_06,False
+f49,fr,Qui est le responsable technique chez Lumière Data ?,Antoine Morel,name,"Je suis Antoine Morel, responsable technique",meeting_06,False
+f50,fr,Quel est le taux de précision visé ?,85 %,number,Le taux de précision visé est de 85 %,meeting_06,False
+f51,fr,Combien de documents de test seront préparés ?,300,number,un jeu de 300 documents de test,meeting_06,False
+f52,fr,Combien de jours durera la formation des utilisateurs ?,2 jours,number,La formation des utilisateurs durera 2 jours,meeting_06,False
+f53,fr,Quel outil sera utilisé pour suivre les tâches ?,Jira,keyword,Nous suivrons les tâches dans Jira,meeting_06,False
+f54,fr,À combien sont plafonnés les frais de déplacement par mission ?,1 500 euros,number,Les frais de déplacement sont plafonnés à 1 500 euros,meeting_06,False
+f55,fr,Quelle est la date de signature du contrat ?,1er décembre,keyword,La date de signature du contrat est le 1er décembre,meeting_06,False
+f56,fr,Combien de langues le système prend-il en charge ?,3,number,Le système prend en charge 3 langues,meeting_06,False
+f57,fr,Quel règlement les données respectent-elles ?,RGPD,keyword,Toutes les données respectent le RGPD,meeting_06,False
+f58,fr,Où aura lieu l'atelier de lancement ?,Beyrouth,keyword,L'atelier de lancement aura lieu à Beyrouth,meeting_06,False
+f59,fr,Quelle sera la fréquence des rapports ?,mensuelle,keyword,La fréquence des rapports sera mensuelle,meeting_06,False
+f60,fr,Quelle pénalité s'applique en cas de retard ?,2 %,number,une pénalité de 2 % s'applique par semaine,meeting_06,False

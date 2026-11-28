@@ -1,0 +1,14 @@
+Hiring plan (confidential)
+Date: 2026-10-19
+Language: en
+
+Hiba Mansour: I am Hiba Mansour, HR lead. This meeting is confidential because it covers salaries.
+Rania Haddad: How many roles are we opening?
+Hiba Mansour: We have 4 open positions: two junior engineers, one data annotator and one project coordinator.
+Lina Saab: The salary band for a junior engineer is $1,800 per month, rising to $2,200 after probation.
+Hiba Mansour: Each candidate meets an interview panel of 3 people: Rania, Omar and myself.
+Rania Haddad: Candidates from outside Beirut should get help with moving.
+Lina Saab: We can offer a relocation allowance of $2,500, paid once.
+Hiba Mansour: The job ads go live on 1 November on LinkedIn and the AUB career portal.
+Rania Haddad: Decision: we hire the two engineers before the pilot starts.
+Hiba Mansour: Action item for me: draft the offer letter template by next Monday.

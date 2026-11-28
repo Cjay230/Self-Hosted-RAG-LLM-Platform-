@@ -1,0 +1,19 @@
+[theme]
+# One accent colour on neutral greys.
+base = "light"
+primaryColor = "#1F6F8B"
+backgroundColor = "#FAFAFB"
+secondaryBackgroundColor = "#F1F3F5"
+textColor = "#1F2328"
+borderColor = "#D9DDE2"
+showWidgetBorder = true
+baseRadius = "6px"
+
+[client]
+# Hides the Deploy button and developer menu items: this app stays on the laptop.
+toolbarMode = "viewer"
+showSidebarNavigation = false
+
+[browser]
+# Streamlit sends usage statistics by default; off, so the app really is offline.
+gatherUsageStats = false

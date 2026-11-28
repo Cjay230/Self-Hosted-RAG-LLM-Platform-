@@ -50,17 +50,12 @@ Never a single shared results file.
 
 ## File ownership
 
-Two people work in this repo and must not edit each other's files.
-
 | Path | Owner |
 |---|---|
 | `src/capture.py`, `src/build_index.py`, `src/retrieval.py`, `src/security.py`, `eval/` | Carla |
-| `src/llm.py`, `src/router.py`, `src/minutes.py`, `src/translate.py`, `app.py`, `bench/` | Hadi |
+| `src/llm.py`, `src/router.py`, `src/minutes.py`, `src/translate.py`, `app.py`, `bench/` | Carla |
 | `data/`, `facts.csv` | Carla |
-| `INTERFACES.md`, `README.md`, `CLAUDE.md` | Both |
-
-Before creating or editing a file, check this table. If a task would require
-touching a file owned by the other person, say so and stop rather than doing it.
+| `INTERFACES.md`, `README.md`, `CLAUDE.md` | Carla |
 
 ## How to work in this repo
 

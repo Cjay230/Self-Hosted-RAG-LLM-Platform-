@@ -1,0 +1,37 @@
+experiment,setting,metric,value,notes
+sweep,7b 4-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 4-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 4-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 4-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 4-bit CPU only,latency_s,,pending: run in Colab
+sweep,7b 4-bit CPU only,tokens_per_s,,pending: run in Colab
+sweep,7b 8-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 8-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 8-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 8-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 8-bit CPU only,latency_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,7b 8-bit CPU only,tokens_per_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,7b 16-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 16-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 16-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 16-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,7b 16-bit CPU only,latency_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,7b 16-bit CPU only,tokens_per_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,3b 4-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 4-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 4-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 4-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 4-bit CPU only,latency_s,,pending: run in Colab
+sweep,3b 4-bit CPU only,tokens_per_s,,pending: run in Colab
+sweep,3b 8-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 8-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 8-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 8-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 8-bit CPU only,latency_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,3b 8-bit CPU only,tokens_per_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,3b 16-bit full GPU,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 16-bit full GPU,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 16-bit partial offload,latency_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 16-bit partial offload,tokens_per_s,,"not applicable: CPU-only laptop (i7-13620H, 16 GB, Intel UHD), no NVIDIA GPU"
+sweep,3b 16-bit CPU only,latency_s,,not measured: only the default 4-bit tags are downloaded on this laptop
+sweep,3b 16-bit CPU only,tokens_per_s,,not measured: only the default 4-bit tags are downloaded on this laptop
