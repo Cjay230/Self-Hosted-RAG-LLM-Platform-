@@ -1,0 +1,29 @@
+time,user,role,action,query,blocked,reason,chunks
+2026-11-29T00:05:11,manager,manager,login,,False,,
+2026-11-29T00:09:24,manager,manager,meeting,American University of Beirut 2.m4a,False,'NoneType' object has no attribute 'strip',
+2026-11-29T00:09:28,manager,manager,meeting,American University of Beirut 3.m4a,False,'NoneType' object has no attribute 'strip',
+2026-11-29T00:09:32,manager,manager,meeting,American University of Beirut 4.m4a,False,done,
+2026-11-29T00:12:15,manager,manager,login,,False,,
+2026-11-29T00:13:19,manager,manager,meeting,American University of Beirut 2.m4a,False,done,
+2026-11-29T00:13:23,manager,manager,meeting,American University of Beirut 3.m4a,False,done,
+2026-11-29T00:13:26,manager,manager,meeting,American University of Beirut 4.m4a,False,done,
+2026-11-29T00:14:08,manager,manager,meeting,American University of Beirut 2.m4a,False,done,
+2026-11-29T00:14:12,manager,manager,meeting,American University of Beirut 3.m4a,False,done,
+2026-11-29T00:14:16,manager,manager,meeting,American University of Beirut 4.m4a,False,done,
+2026-11-29T00:39:29,manager,-,login,,True,bad password,
+2026-11-29T00:39:35,manager,manager,login,,False,,
+2026-11-29T00:46:04,manager,manager,login,,False,,
+2026-11-29T00:47:26,manager,manager,login,,False,,
+2026-11-29T00:48:02,manager,manager,meeting,American University of Beirut 2.m4a,False,"<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+2026-11-29T00:48:46,manager,manager,login,,False,,
+2026-11-29T00:49:45,manager,manager,login,,False,,
+2026-11-29T01:07:42,manager,manager,meeting,American University of Beirut 2.m4a,False,done,
+2026-11-29T01:07:47,manager,manager,meeting,American University of Beirut 3.m4a,False,done,
+2026-11-29T01:07:52,manager,manager,meeting,American University of Beirut 4.m4a,False,done,
+2026-11-29T11:10:22,manager,manager,scan,WhatsApp Image 2026-11-28 at 11.50.41 (4).jpeg,False,done,
+2026-11-29T11:11:48,manager,manager,ask,who owns the atlas pipeline,False,answered,meeting_01_p1_c1;scan_01_p1_c1;scan_02_p1_c1;doc11_p55_c1;doc11_p3_c1
+2026-11-29T11:13:51,manager,manager,translate,"17:236 20
+Outlook
+softquesarl-inmind-ai.odoo com
+Which state",False,done,
+2026-11-29T15:22:38,manager,manager,login,,False,,

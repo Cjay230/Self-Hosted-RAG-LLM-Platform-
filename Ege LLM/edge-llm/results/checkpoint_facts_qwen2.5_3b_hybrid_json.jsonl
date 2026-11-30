@@ -1,0 +1,60 @@
+{"question": "What is the approved first-year budget for Project Atlas?", "answer": "$185,000", "citations": ["meeting_01_p1_c1"], "attempts": 1, "latency_s": 17.394565105438232}
+{"question": "Who is the project director for Atlas?", "answer": "Rania Haddad", "citations": [], "attempts": 1, "latency_s": 16.62079644203186}
+{"question": "When is the Atlas pilot launch planned?", "answer": "15 January 2027", "citations": ["meeting_01_p1_c1"], "attempts": 1, "latency_s": 23.55560851097107}
+{"question": "At how many sites will the Atlas pilot run?", "answer": "3", "citations": ["scan_02_p1_c1"], "attempts": 1, "latency_s": 21.50015425682068}
+{"question": "What is the total cost of the GPU line for Atlas?", "answer": "$3,800", "citations": ["meeting_01_p1_c1"], "attempts": 1, "latency_s": 16.572096824645996}
+{"question": "Who owns the Atlas data pipeline?", "answer": "Karim Nassar", "citations": ["meeting_01_p1_c1"], "attempts": 1, "latency_s": 18.315273761749268}
+{"question": "On which day is the weekly Atlas sync held?", "answer": "15 January 2027", "citations": [], "attempts": 1, "latency_s": 15.08759331703186}
+{"question": "How often must passwords be changed under the new rule?", "answer": "every 90 days", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 26.987064599990845}
+{"question": "What was the click rate of the September phishing test?", "answer": "12 percent", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 32.40851807594299}
+{"question": "Who is the company's security officer?", "answer": "Nour Hamdan", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 29.641646146774292}
+{"question": "By what date must all laptops have full disk encryption?", "answer": "30 November", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 24.72617483139038}
+{"question": "How many laptops does the company have?", "answer": "48", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 31.296461582183838}
+{"question": "Which VPN is replacing OpenVPN?", "answer": "WireGuard", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 23.846776962280273}
+{"question": "When is the next incident response drill?", "answer": "The next incident response drill is on 4 December.", "citations": ["meeting_02_p1_c1"], "attempts": 1, "latency_s": 28.852668046951294}
+{"question": "How many open positions are in the hiring plan?", "answer": "4", "citations": [], "attempts": 1, "latency_s": 34.34634613990784}
+{"question": "What is the monthly salary band for a junior engineer?", "answer": "$1,800 per month, rising to $2,200 after probation.", "citations": ["meeting_03_p1_c1"], "attempts": 1, "latency_s": 28.200014114379883}
+{"question": "Who is the HR lead?", "answer": "Hiba Mansour", "citations": ["scan_03_p1_c1", "meeting_03_p1_c1"], "attempts": 1, "latency_s": 17.46609115600586}
+{"question": "How many people sit on each interview panel?", "answer": "3", "citations": [], "attempts": 1, "latency_s": 18.395391702651978}
+{"question": "How much is the relocation allowance?", "answer": "$2,500", "citations": ["scan_03_p1_c1", "meeting_03_p1_c1"], "attempts": 1, "latency_s": 50.763784885406494}
+{"question": "When do the job ads go live?", "answer": "The job ads go live on 1 November on LinkedIn and the AUB career portal.", "citations": ["meeting_03_p1_c1"], "attempts": 1, "latency_s": 520.4003467559814}
+{"question": "كم عدد البلديات المشاركة في المرحلة الأولى؟", "answer": "خمس بلديات", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 22.78009581565857}
+{"question": "من هو ممثل البلدية؟", "answer": "زياد كرم", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 3.9178593158721924}
+{"question": "ما هي مدة العقد مع البلدية؟", "answer": "مدة العقد 18 شهراً، تبدأ بعد التوقيع مباشرة.", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 30.5181565284729}
+{"question": "ما هي قيمة الدفعة الأولى؟", "answer": "40,000 دولار", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 24.36831545829773}
+{"question": "متى موعد تسليم التقرير الأول للبلدية؟", "answer": "20 كانون الأول", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 19.692220449447632}
+{"question": "ما هي لغة الواجهة الأساسية؟", "answer": "لغة الواجهة الأساسية هي العربية", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 25.95393204689026}
+{"question": "كم عدد المستخدمين المتوقعين من موظفي البلديات؟", "answer": "250", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 17.643336296081543}
+{"question": "ما هي نسبة التوفر المطلوبة؟", "answer": "نسبة التوفر المطلوبة 99.5 بالمئة خلال ساعات العمل.", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 25.714492321014404}
+{"question": "من سيكتب المواصفات التقنية؟", "answer": "مايا فارس ستكتب المواصفات التقنية وترسلها لكم.", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 21.57510280609131}
+{"question": "أين سيعقد الاجتماع القادم مع البلدية؟", "answer": "الاجتماع القادم في مبنى البلدية في الحمرا.", "citations": ["meeting_04_p1_c1"], "attempts": 1, "latency_s": 25.325562953948975}
+{"question": "من هو مدير العمليات؟", "answer": "فادي رزق", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 31.78253483772278}
+{"question": "ما هي ميزانية المعدات لهذا الفصل؟", "answer": "ميزانية المعدات لهذا الفصل 22,000 دولار", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 24.330039501190186}
+{"question": "كم ساعة يعمل المولد يومياً؟", "answer": "المولد يعمل 6 ساعات يومياً حالياً", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 28.78855299949646}
+{"question": "ما هو مزود الإنترنت الجديد؟", "answer": "المزود الجديد للإنترنت هو IDM", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 26.504491806030273}
+{"question": "ما هي سرعة خط الإنترنت الجديد؟", "answer": "سرعة خط الإنترنت الجديد 200 ميغابت في الثانية.", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 22.800530910491943}
+{"question": "متى موعد نقل المكتب؟", "answer": "موعد نقل المكتب هو 8 شباط", "citations": ["scan_04_p1_c1", "meeting_05_p1_c1"], "attempts": 1, "latency_s": 29.012956619262695}
+{"question": "كم موظفاً يتسع المكتب الجديد؟", "answer": "32 موظفاً", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 22.06444478034973}
+{"question": "كم تبلغ تكلفة الإيجار الشهري للمكتب الجديد؟", "answer": "3,200 دولار", "citations": ["scan_04_p1_c1"], "attempts": 1, "latency_s": 21.304555892944336}
+{"question": "من هي مسؤولة المشتريات؟", "answer": "لينا صعب", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 22.451386213302612}
+{"question": "ما هي فترة الضمان على الخوادم الجديدة؟", "answer": "فترة الضمان 3 سنوات.", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 28.159934520721436}
+{"question": "Qui est la directrice de Lumière Data ?", "answer": "Claire Dubois", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.769325494766235}
+{"question": "Quel est le montant du partenariat pour la première année ?", "answer": "60 000 euros", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 20.42907428741455}
+{"question": "Combien de temps durera la phase pilote ?", "answer": "6 mois", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 18.751267194747925}
+{"question": "Dans quelle ville le serveur sera-t-il hébergé ?", "answer": "Marseille", "citations": [], "attempts": 1, "latency_s": 30.172139406204224}
+{"question": "Combien d'ingénieurs seront détachés sur le projet ?", "answer": "2", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.60282325744629}
+{"question": "Quand aura lieu la réunion de suivi ?", "answer": "La réunion de suivi aura lieu le 16 décembre, en visioconférence.", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.04103446006775}
+{"question": "Dans quelle langue les rapports mensuels seront-ils rédigés ?", "answer": "anglais", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.0514497756958}
+{"question": "Quel est le délai de réponse aux incidents ?", "answer": "Le délai de réponse aux incidents est de 4 heures ouvrées.", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 31.467639207839966}
+{"question": "Qui est le responsable technique chez Lumière Data ?", "answer": "Antoine Morel", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 35.44727182388306}
+{"question": "Quel est le taux de précision visé ?", "answer": "85 %", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.961525201797485}
+{"question": "Combien de documents de test seront préparés ?", "answer": "300", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 27.443798542022705}
+{"question": "Combien de jours durera la formation des utilisateurs ?", "answer": "2 jours", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 18.758217811584473}
+{"question": "Quel outil sera utilisé pour suivre les tâches ?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 28.92357301712036}
+{"question": "À combien sont plafonnés les frais de déplacement par mission ?", "answer": "1 500 euros", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 30.209396839141846}
+{"question": "Quelle est la date de signature du contrat ?", "answer": "1er décembre", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 31.27411913871765}
+{"question": "Combien de langues le système prend-il en charge ?", "answer": "3", "citations": [], "attempts": 1, "latency_s": 27.12876033782959}
+{"question": "Quel règlement les données respectent-elles ?", "answer": "Le RGPD", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 26.61941123008728}
+{"question": "Où aura lieu l'atelier de lancement ?", "answer": "Beyrouth", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 8.482094764709473}
+{"question": "Quelle sera la fréquence des rapports ?", "answer": "mensuelle", "citations": [], "attempts": 1, "latency_s": 29.97175621986389}
+{"question": "Quelle pénalité s'applique en cas de retard ?", "answer": "En cas de retard, une pénalité de 2 % s'applique par semaine.", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 20.971073150634766}

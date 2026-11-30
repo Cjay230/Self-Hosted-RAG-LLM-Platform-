@@ -1,0 +1,3 @@
+experiment,setting,metric,value,notes
+validator test (sample reply),meeting_01,rows kept / rejected,2 / 1,"hand-written sample, not a model output"
+actions extracted,all meetings,rows kept / rejected,,pending: run in Colab

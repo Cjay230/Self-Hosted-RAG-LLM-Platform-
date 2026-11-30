@@ -1,0 +1,11 @@
+experiment,setting,metric,value,notes
+CV macro F1 (train split),l1 C=0.01,macro F1,0.0962,
+CV macro F1 (train split),l1 C=0.1,macro F1,0.5568,
+CV macro F1 (train split),l1 C=1,macro F1,0.5678,
+CV macro F1 (train split),l1 C=10,macro F1,0.6756,
+CV macro F1 (train split),l2 C=0.01,macro F1,0.6298,
+CV macro F1 (train split),l2 C=0.1,macro F1,0.6298,
+CV macro F1 (train split),l2 C=1,macro F1,0.6298,
+CV macro F1 (train split),l2 C=10,macro F1,0.6292,
+held-out test,l1 C=10,macro F1,0.6373,
+held-out test,l1 C=10,accuracy,0.6667,

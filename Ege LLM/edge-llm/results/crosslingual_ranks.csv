@@ -1,0 +1,16 @@
+id,source_language,question_language,question,tfidf_cross_rank,tfidf_same_rank,dense_cross_rank,dense_same_rank,hybrid_cross_rank,hybrid_same_rank
+f01,en,ar,ما هي الميزانية المعتمدة للسنة الأولى لمشروع Atlas؟,4,2,5,2,4,2
+f05,en,fr,Quel est le coût total de la ligne GPU pour Atlas ?,7,1,1,1,1,1
+f09,en,ar,ما كانت نسبة النقر في اختبار التصيّد الاحتيالي في أيلول؟,122,1,178,1,194,1
+f13,en,fr,Quel VPN remplace OpenVPN ?,1,1,44,2,1,1
+f17,en,ar,من يقود قسم الموارد البشرية؟,140,2,190,4,192,2
+f21,ar,en,How many municipalities take part in the first phase?,298,2,1,1,14,1
+f25,ar,fr,Quand le premier rapport doit-il être remis à la municipalité ?,191,1,11,1,157,1
+f29,ar,en,Who will write the technical specifications?,151,1,19,51,44,1
+f33,ar,fr,Combien d'heures par jour le générateur fonctionne-t-il ?,181,1,31,1,129,1
+f37,ar,en,How many employees can the new office hold?,6,1,6,3,4,1
+f41,fr,en,Who is the director of Lumière Data?,2,1,1,1,2,1
+f45,fr,ar,كم عدد المهندسين الذين سيتم إلحاقهم بالمشروع؟,25,3,243,8,244,2
+f49,fr,en,Who is the technical lead at Lumière Data?,2,2,1,1,2,2
+f53,fr,ar,ما هي الأداة التي ستُستخدم لمتابعة المهام؟,106,4,357,46,358,6
+f57,fr,en,Which regulation does the data comply with?,271,3,106,16,147,4

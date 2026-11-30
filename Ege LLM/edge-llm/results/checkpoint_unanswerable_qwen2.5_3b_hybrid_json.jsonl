@@ -1,0 +1,20 @@
+{"question": "What is the visitor parking fee at the Cedar Analytics office?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 3.8941996097564697}
+{"question": "Who won the internal hackathon in 2025?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 26.5213303565979}
+{"question": "What is the name of the municipality's mayor?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 30.842458486557007}
+{"question": "How many GPUs does Lumière Data own?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 16.974506616592407}
+{"question": "What was Atlas's budget in 2024?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 11.518878698348999}
+{"question": "Which cloud provider hosts the company email?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 33.152710914611816}
+{"question": "What is Omar Khoury's phone number?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 19.056010961532593}
+{"question": "When is the company's annual party?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 30.44792079925537}
+{"question": "ما هو راتب مدير العمليات؟", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 24.668726205825806}
+{"question": "كم عدد الطوابق في مبنى البلدية؟", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 23.422818183898926}
+{"question": "ما هو اسم مدير شركة IDM؟", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 22.314982175827026}
+{"question": "متى تأسست شركة Cedar Analytics؟", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 27.447251558303833}
+{"question": "كم يبلغ سعر المولد الجديد؟", "answer": "المولد يعمل 6 ساعات يومياً حالياً، وسنضيف بطاريات للخوادم.", "citations": ["meeting_05_p1_c1"], "attempts": 1, "latency_s": 33.573869705200195}
+{"question": "ما هي ساعات عمل البلدية يوم السبت؟", "answer": "99.5 بالمئة خلال ساعات العمل", "citations": [], "attempts": 1, "latency_s": 35.727627754211426}
+{"question": "Quel est le chiffre d'affaires de Lumière Data ?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 21.36521339416504}
+{"question": "Combien d'employés travaillent à Marseille ?", "answer": "2", "citations": ["meeting_06_p1_c1"], "attempts": 1, "latency_s": 36.27350735664368}
+{"question": "Quel est le nom du directeur financier de Lumière Data ?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 16.981886863708496}
+{"question": "Quelle est l'adresse exacte du bureau de Paris ?", "answer": "Paris", "citations": [], "attempts": 1, "latency_s": 41.13177943229675}
+{"question": "Quand Lumière Data a-t-elle été fondée ?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 26.653697729110718}
+{"question": "Quel est le budget marketing pour 2027 ?", "answer": "I don't know", "citations": [], "attempts": 1, "latency_s": 33.631025314331055}

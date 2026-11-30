@@ -1,0 +1,13 @@
+experiment,setting,metric,value,notes
+cross-language question,tfidf,Recall@1,0.0667,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+cross-language question,tfidf,Recall@5,0.2667,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+same-language question (control),tfidf,Recall@1,0.5333,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+same-language question (control),tfidf,Recall@5,1.0,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+cross-language question,dense,Recall@1,0.2667,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+cross-language question,dense,Recall@5,0.3333,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+same-language question (control),dense,Recall@1,0.4667,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+same-language question (control),dense,Recall@5,0.7333,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+cross-language question,hybrid,Recall@1,0.1333,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+cross-language question,hybrid,Recall@5,0.4,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+same-language question (control),hybrid,Recall@1,0.6,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"
+same-language question (control),hybrid,Recall@5,0.9333,"n=15, same 15 facts in both conditions; Latin-script proper nouns (Atlas, OpenVPN, Lumière Data) survive translation and still give TF-IDF words to match"

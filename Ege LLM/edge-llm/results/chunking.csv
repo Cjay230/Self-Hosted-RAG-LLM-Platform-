@@ -1,0 +1,6 @@
+experiment,setting,metric,value,notes
+chunks,500/50,total chunks,678,
+chunks,500/50,document chunks,651,
+chunks,500/50,scan chunks,21,
+chunks,500/50,meeting chunks,6,
+chunks,500/50,max tokens,500,
