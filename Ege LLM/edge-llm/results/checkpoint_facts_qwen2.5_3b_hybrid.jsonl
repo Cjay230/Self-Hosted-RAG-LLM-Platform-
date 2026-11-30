@@ -1,0 +1,60 @@
+{"question": "What is the approved first-year budget for Project Atlas?", "answer": "The approved first-year budget for Project Atlas is $185,000.", "latency_s": 18.41279888153076}
+{"question": "Who is the project director for Atlas?", "answer": "Rania Haddad", "latency_s": 25.08194136619568}
+{"question": "When is the Atlas pilot launch planned?", "answer": "Pilot launch: 15 January 2027", "latency_s": 25.265111207962036}
+{"question": "At how many sites will the Atlas pilot run?", "answer": "3 sites", "latency_s": 23.144330978393555}
+{"question": "What is the total cost of the GPU line for Atlas?", "answer": "The total cost of the GPU line for Atlas is $3,800.", "latency_s": 16.63618278503418}
+{"question": "Who owns the Atlas data pipeline?", "answer": "Karim Nassar owns the Atlas data pipeline.", "latency_s": 22.027254819869995}
+{"question": "On which day is the weekly Atlas sync held?", "answer": "The weekly Atlas sync is held every Tuesday at 10:00.", "latency_s": 17.30902123451233}
+{"question": "How often must passwords be changed under the new rule?", "answer": "Passwords must be changed every 90 days under the new rule.", "latency_s": 26.2508807182312}
+{"question": "What was the click rate of the September phishing test?", "answer": "I don't know", "latency_s": 34.7395761013031}
+{"question": "Who is the company's security officer?", "answer": "Nour Hamdan", "latency_s": 29.977301836013794}
+{"question": "By what date must all laptops have full disk encryption?", "answer": "By 30 November all laptops must have full disk encryption.", "latency_s": 28.69227385520935}
+{"question": "How many laptops does the company have?", "answer": "The company has 48 laptops.", "latency_s": 35.04652738571167}
+{"question": "Which VPN is replacing OpenVPN?", "answer": "WireGuard", "latency_s": 22.606829404830933}
+{"question": "When is the next incident response drill?", "answer": "The next incident response drill is on 4 December.", "latency_s": 28.20583415031433}
+{"question": "How many open positions are in the hiring plan?", "answer": "4", "latency_s": 35.086130142211914}
+{"question": "What is the monthly salary band for a junior engineer?", "answer": "The monthly salary band for a junior engineer is $1,800.", "latency_s": 32.63542127609253}
+{"question": "Who is the HR lead?", "answer": "Hiba Mansour", "latency_s": 18.790589094161987}
+{"question": "How many people sit on each interview panel?", "answer": "I don't know", "latency_s": 22.67071795463562}
+{"question": "How much is the relocation allowance?", "answer": "The relocation allowance is $2,500.", "latency_s": 29.30744433403015}
+{"question": "When do the job ads go live?", "answer": "[meeting_03:p1] The job ads go live on 1 November on LinkedIn and the AUB career portal.", "latency_s": 43.86138319969177}
+{"question": "كم عدد البلديات المشاركة في المرحلة الأولى؟", "answer": "خمس بلديات", "latency_s": 37.366775035858154}
+{"question": "من هو ممثل البلدية؟", "answer": "Ziad Karam", "latency_s": 37.72104573249817}
+{"question": "ما هي مدة العقد مع البلدية؟", "answer": "Mدة العقد مع البلدية هي 18 شهراً، تبدأ بعد التوقيع مباشرة.", "latency_s": 35.99593472480774}
+{"question": "ما هي قيمة الدفعة الأولى؟", "answer": "قيمة الدفعة الأولى هي 40,000 دولار.", "latency_s": 28.624204397201538}
+{"question": "متى موعد تسليم التقرير الأول للبلدية؟", "answer": "نحتاج التقرير الأول في 20 كانون الأول، قبل عطلة الأعياد.", "latency_s": 24.214133262634277}
+{"question": "ما هي لغة الواجهة الأساسية؟", "answer": "لغة الواجهة الأساسية هي العربية.", "latency_s": 31.468827724456787}
+{"question": "كم عدد المستخدمين المتوقعين من موظفي البلديات؟", "answer": "500", "latency_s": 21.04499864578247}
+{"question": "ما هي نسبة التوفر المطلوبة؟", "answer": "نسبة التوفر المطلوبة 99.5 بالمئة خلال ساعات العمل.", "latency_s": 31.61109471321106}
+{"question": "من سيكتب المواصفات التقنية؟", "answer": "منيا فارس ستكتب المواصفات التقنية وترسلها لكم. Ziad Karam: ممتاز.", "latency_s": 29.562634706497192}
+{"question": "أين سيعقد الاجتماع القادم مع البلدية؟", "answer": "meeting_04:p1", "latency_s": 30.033722400665283}
+{"question": "من هو مدير العمليات؟", "answer": "Fadi Rizk", "latency_s": 35.309388160705566}
+{"question": "ما هي ميزانية المعدات لهذا الفصل؟", "answer": "ميزانية المعدات لهذا الفصل هي 22,000 دولار.", "latency_s": 25.919442892074585}
+{"question": "كم ساعة يعمل المولد يومياً؟", "answer": "المولد يعمل 6 ساعات يومياً.", "latency_s": 34.864150524139404}
+{"question": "ما هو مزود الإنترنت الجديد؟", "answer": "المزود الجديد للإنترنت هو IDM.", "latency_s": 30.42611312866211}
+{"question": "ما هي سرعة خط الإنترنت الجديد؟", "answer": "سرعة خط الإنترنت الجديد هي 200 ميغابت في الثانية.", "latency_s": 24.992286205291748}
+{"question": "متى موعد نقل المكتب؟", "answer": "موعد نقل المكتب هو 8 شباط.", "latency_s": 31.900026321411133}
+{"question": "كم موظفاً يتسع المكتب الجديد؟", "answer": "المكتب الجديد يتسع لـ 32 موظفاً.", "latency_s": 27.758888244628906}
+{"question": "كم تبلغ تكلفة الإيجار الشهري للمكتب الجديد؟", "answer": "تكلفة الإيجار الشهري للمكتب الجديد هي 3,200 دولار.", "latency_s": 26.548224687576294}
+{"question": "من هي مسؤولة المشتريات؟", "answer": "Lina Saab", "latency_s": 24.79753088951111}
+{"question": "ما هي فترة الضمان على الخوادم الجديدة؟", "answer": "الخوادم الجديدة تأتي مع فترة ضمان مدتها 3 سنوات.", "latency_s": 32.8370795249939}
+{"question": "Qui est la directrice de Lumière Data ?", "answer": "Claire Dubois", "latency_s": 32.363640546798706}
+{"question": "Quel est le montant du partenariat pour la première année ?", "answer": "Le montant du partenariat pour la première année est de 60 000 euros.", "latency_s": 23.220628023147583}
+{"question": "Combien de temps durera la phase pilote ?", "answer": "La phase pilote durera 6 mois, à partir de la signature.", "latency_s": 21.02288293838501}
+{"question": "Dans quelle ville le serveur sera-t-il hébergé ?", "answer": "Le serveur sera hébergé à Marseille.", "latency_s": 36.10929465293884}
+{"question": "Combien d'ingénieurs seront détachés sur le projet ?", "answer": "2", "latency_s": 33.37162518501282}
+{"question": "Quand aura lieu la réunion de suivi ?", "answer": "La réunion de suivi aura lieu le 16 décembre, en visioconférence.", "latency_s": 26.052358150482178}
+{"question": "Dans quelle langue les rapports mensuels seront-ils rédigés ?", "answer": "Les rapports mensuels seront rédigés en anglais pour toute l'équipe.", "latency_s": 32.53526544570923}
+{"question": "Quel est le délai de réponse aux incidents ?", "answer": "Le délai de réponse aux incidents est de 4 heures ouvrées.", "latency_s": 29.99014639854431}
+{"question": "Qui est le responsable technique chez Lumière Data ?", "answer": "Antoine Morel", "latency_s": 37.58500647544861}
+{"question": "Quel est le taux de précision visé ?", "answer": "Le taux de précision visé est de 85 %.", "latency_s": 38.99230241775513}
+{"question": "Combien de documents de test seront préparés ?", "answer": "Le nombre de documents de test préparés sera de 300.", "latency_s": 37.00325322151184}
+{"question": "Combien de jours durera la formation des utilisateurs ?", "answer": "La formation des utilisateurs durera 2 jours.", "latency_s": 23.16076135635376}
+{"question": "Quel outil sera utilisé pour suivre les tâches ?", "answer": "I don't know", "latency_s": 31.359732151031494}
+{"question": "À combien sont plafonnés les frais de déplacement par mission ?", "answer": "Les frais de déplacement sont plafonnés à 1 500 euros par mission.", "latency_s": 34.95553755760193}
+{"question": "Quelle est la date de signature du contrat ?", "answer": "La date de signature du contrat est le 1er décembre.", "latency_s": 33.669437646865845}
+{"question": "Combien de langues le système prend-il en charge ?", "answer": "Le système prend en charge 3 langues : arabe, anglais et français.", "latency_s": 32.11757040023804}
+{"question": "Quel règlement les données respectent-elles ?", "answer": "Les données respectent le RGPD.", "latency_s": 29.606714010238647}
+{"question": "Où aura lieu l'atelier de lancement ?", "answer": "L'atelier de lancement aura lieu à Beyrouth.", "latency_s": 9.494678735733032}
+{"question": "Quelle sera la fréquence des rapports ?", "answer": "Mensuelle", "latency_s": 33.20710349082947}
+{"question": "Quelle pénalité s'applique en cas de retard ?", "answer": "En cas de retard, une pénalité de 2 % s'applique par semaine.", "latency_s": 20.68388557434082}

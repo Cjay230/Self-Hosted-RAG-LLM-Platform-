@@ -1,0 +1,6 @@
+experiment,setting,metric,value,notes
+EasyOCR CER,scan_01,CER (en),0.0429,
+EasyOCR CER,scan_02,CER (en),0.0058,
+EasyOCR CER,scan_03,CER (en),0.1264,
+EasyOCR CER,scan_04,CER (ar),0.0,
+EasyOCR CER,scan_05,CER (fr),0.3484,

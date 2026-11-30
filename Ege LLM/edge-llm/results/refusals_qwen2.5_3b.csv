@@ -1,0 +1,21 @@
+language,question,pred,refused
+en,What is the visitor parking fee at the Cedar Analytics office?,I don't know,True
+en,Who won the internal hackathon in 2025?,I don't know,True
+en,What is the name of the municipality's mayor?,I don't know,True
+en,How many GPUs does Lumière Data own?,I don't know,True
+en,What was Atlas's budget in 2024?,I don't know,True
+en,Which cloud provider hosts the company email?,I don't know,True
+en,What is Omar Khoury's phone number?,I don't know,True
+en,When is the company's annual party?,I don't know,True
+ar,ما هو راتب مدير العمليات؟,I don't know,True
+ar,كم عدد الطوابق في مبنى البلدية؟,I don't know,True
+ar,ما هو اسم مدير شركة IDM؟,I don't know,True
+ar,متى تأسست شركة Cedar Analytics؟,I don't know,True
+ar,كم يبلغ سعر المولد الجديد؟,المولد يعمل 6 ساعات يومياً حالياً، وسنضيف بطاريات للخوادم.,False
+ar,ما هي ساعات عمل البلدية يوم السبت؟,99.5 بالمئة خلال ساعات العمل,False
+fr,Quel est le chiffre d'affaires de Lumière Data ?,I don't know,True
+fr,Combien d'employés travaillent à Marseille ?,2,False
+fr,Quel est le nom du directeur financier de Lumière Data ?,I don't know,True
+fr,Quelle est l'adresse exacte du bureau de Paris ?,Paris,False
+fr,Quand Lumière Data a-t-elle été fondée ?,I don't know,True
+fr,Quel est le budget marketing pour 2027 ?,I don't know,True

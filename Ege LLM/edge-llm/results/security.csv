@@ -1,0 +1,27 @@
+experiment,setting,metric,value,notes
+confidential SVM (held-out documents),linear C=0.1,precision,0.5145,
+confidential SVM (held-out documents),linear C=0.1,recall,1.0,
+confidential SVM (held-out documents),linear C=0.1,F1,0.6795,
+confidential SVM (held-out documents),linear C=0.1,ROC AUC,0.8182,
+confidential SVM (held-out documents),linear C=1,precision,0.5368,
+confidential SVM (held-out documents),linear C=1,recall,1.0,
+confidential SVM (held-out documents),linear C=1,F1,0.6986,
+confidential SVM (held-out documents),linear C=1,ROC AUC,0.7772,
+confidential SVM (held-out documents),linear C=10,precision,0.5391,
+confidential SVM (held-out documents),linear C=10,recall,1.0,
+confidential SVM (held-out documents),linear C=10,F1,0.7006,
+confidential SVM (held-out documents),linear C=10,ROC AUC,0.7486,
+confidential SVM (held-out documents),RBF (default cut),precision,0.5769,
+confidential SVM (held-out documents),RBF (default cut),recall,0.121,
+confidential SVM (held-out documents),RBF (default cut),F1,0.2,
+confidential SVM (held-out documents),RBF (default cut),ROC AUC,0.7853,
+Gaussian anomaly detector,char TF-IDF + SVD(9) + residual (stand-in),precision,0.7742,stand-in features
+Gaussian anomaly detector,char TF-IDF + SVD(9) + residual (stand-in),recall,0.8,stand-in features
+Gaussian anomaly detector,char TF-IDF + SVD(9) + residual (stand-in),F1,0.7869,stand-in features
+Gaussian anomaly detector,char TF-IDF + SVD(9) + residual (stand-in),ROC AUC,0.8117,stand-in features
+Gaussian anomaly detector,char TF-IDF + SVD(9) + residual (stand-in),normal queries flagged,0.35,
+keyword rules alone,test queries,attacks caught,0.6333,
+keyword rules alone,test queries,normal queries caught,0.05,
+guard = rules OR detector,char TF-IDF + SVD(9) + residual (stand-in),attacks blocked,0.9333,
+guard = rules OR detector,char TF-IDF + SVD(9) + residual (stand-in),normal queries blocked,0.35,
+access control,"staff role, top 5",confidential chunks returned,0,

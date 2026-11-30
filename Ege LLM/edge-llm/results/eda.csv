@@ -1,0 +1,7 @@
+experiment,setting,metric,value,notes
+token cost,parallel sentences,tokens (en),214,
+token cost,parallel sentences,ratio en/en,1.0,
+token cost,parallel sentences,tokens (ar),322,
+token cost,parallel sentences,ratio ar/en,1.5047,
+token cost,parallel sentences,tokens (fr),375,
+token cost,parallel sentences,ratio fr/en,1.7523,

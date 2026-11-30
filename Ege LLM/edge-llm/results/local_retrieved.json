@@ -1,0 +1,1688 @@
+{
+ "tfidf": {
+  "What is the approved first-year budget for Project Atlas?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "doc02_p2_c2",
+   "scan_02_p1_c1",
+   "doc02_p3_c2"
+  ],
+  "Who is the project director for Atlas?": [
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc08_p4_c1",
+   "doc08_p5_c1"
+  ],
+  "When is the Atlas pilot launch planned?": [
+   "scan_02_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_02_p1_c1",
+   "doc18_p7_c1"
+  ],
+  "At how many sites will the Atlas pilot run?": [
+   "scan_02_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c2"
+  ],
+  "What is the total cost of the GPU line for Atlas?": [
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "scan_01_p1_c1",
+   "doc09_p1_c2",
+   "doc28_p5_c1"
+  ],
+  "Who owns the Atlas data pipeline?": [
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "scan_01_p1_c1",
+   "doc05_p6_c2",
+   "doc13_p4_c1"
+  ],
+  "On which day is the weekly Atlas sync held?": [
+   "scan_02_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "doc06_p1_c1",
+   "doc12_p30_c1"
+  ],
+  "How often must passwords be changed under the new rule?": [
+   "meeting_02_p1_c1",
+   "doc12_p3_c1",
+   "doc08_p7_c1",
+   "doc11_p47_c1",
+   "doc11_p57_c1"
+  ],
+  "What was the click rate of the September phishing test?": [
+   "meeting_02_p1_c1",
+   "doc08_p7_c1",
+   "doc12_p7_c1",
+   "doc19_p2_c1",
+   "doc07_p26_c1"
+  ],
+  "Who is the company's security officer?": [
+   "meeting_02_p1_c1",
+   "doc02_p4_c2",
+   "doc01_p1_c1",
+   "doc03_p1_c1",
+   "doc02_p4_c1"
+  ],
+  "By what date must all laptops have full disk encryption?": [
+   "meeting_02_p1_c1",
+   "doc03_p1_c1",
+   "doc30_p32_c2",
+   "doc26_p4_c1",
+   "doc11_p50_c1"
+  ],
+  "How many laptops does the company have?": [
+   "doc08_p7_c1",
+   "meeting_02_p1_c1",
+   "doc05_p10_c2",
+   "doc02_p4_c2",
+   "doc01_p1_c1"
+  ],
+  "Which VPN is replacing OpenVPN?": [
+   "meeting_02_p1_c1",
+   "doc38_p2_c2",
+   "doc03_p1_c1",
+   "doc07_p31_c1",
+   "doc12_p11_c1"
+  ],
+  "When is the next incident response drill?": [
+   "meeting_02_p1_c1",
+   "doc06_p2_c1",
+   "doc07_p40_c2",
+   "doc07_p35_c1",
+   "doc07_p1_c1"
+  ],
+  "How many open positions are in the hiring plan?": [
+   "meeting_03_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c2",
+   "doc08_p4_c1",
+   "doc07_p28_c1"
+  ],
+  "What is the monthly salary band for a junior engineer?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "doc02_p5_c2",
+   "meeting_02_p1_c1",
+   "doc02_p2_c1"
+  ],
+  "Who is the HR lead?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "doc12_p14_c1",
+   "doc07_p40_c1",
+   "meeting_02_p1_c1"
+  ],
+  "How many people sit on each interview panel?": [
+   "meeting_03_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c2",
+   "doc08_p1_c1",
+   "doc08_p4_c1"
+  ],
+  "How much is the relocation allowance?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "doc07_p28_c1",
+   "doc02_p2_c1",
+   "doc18_p7_c1"
+  ],
+  "When do the job ads go live?": [
+   "meeting_03_p1_c1",
+   "doc08_p8_c1",
+   "doc05_p11_c1",
+   "doc08_p7_c1",
+   "doc07_p26_c1"
+  ],
+  "كم عدد البلديات المشاركة في المرحلة الأولى؟": [
+   "doc25_p7_c1",
+   "meeting_04_p1_c1",
+   "doc22_p3_c2",
+   "doc30_p1_c2",
+   "doc21_p1_c1"
+  ],
+  "من هو ممثل البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc22_p3_c3",
+   "doc25_p1_c1",
+   "doc23_p5_c3",
+   "doc23_p4_c2"
+  ],
+  "ما هي مدة العقد مع البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc30_p30_c1",
+   "doc24_p16_c1",
+   "doc24_p7_c1",
+   "doc22_p3_c3"
+  ],
+  "ما هي قيمة الدفعة الأولى؟": [
+   "meeting_04_p1_c1",
+   "doc30_p1_c2",
+   "doc26_p2_c1",
+   "doc25_p6_c1",
+   "doc24_p26_c1"
+  ],
+  "متى موعد تسليم التقرير الأول للبلدية؟": [
+   "meeting_04_p1_c1",
+   "scan_04_p1_c1",
+   "doc27_p7_c2",
+   "doc30_p12_c2",
+   "doc27_p7_c1"
+  ],
+  "ما هي لغة الواجهة الأساسية؟": [
+   "meeting_04_p1_c1",
+   "doc30_p16_c1",
+   "doc30_p13_c1",
+   "doc28_p6_c1",
+   "doc30_p23_c1"
+  ],
+  "كم عدد المستخدمين المتوقعين من موظفي البلديات؟": [
+   "doc25_p7_c1",
+   "meeting_04_p1_c1",
+   "scan_04_p1_c1",
+   "doc23_p5_c3",
+   "doc24_p24_c1"
+  ],
+  "ما هي نسبة التوفر المطلوبة؟": [
+   "meeting_04_p1_c1",
+   "doc26_p7_c1",
+   "doc26_p1_c1",
+   "doc23_p6_c1",
+   "doc23_p1_c2"
+  ],
+  "من سيكتب المواصفات التقنية؟": [
+   "meeting_04_p1_c1",
+   "doc24_p8_c1",
+   "doc28_p6_c1",
+   "doc24_p6_c1",
+   "doc24_p16_c2"
+  ],
+  "أين سيعقد الاجتماع القادم مع البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc21_p2_c2",
+   "doc22_p2_c2",
+   "doc21_p1_c2",
+   "doc23_p3_c2"
+  ],
+  "من هو مدير العمليات؟": [
+   "meeting_05_p1_c1",
+   "doc22_p3_c3",
+   "doc28_p5_c1",
+   "doc25_p1_c1",
+   "doc22_p2_c1"
+  ],
+  "ما هي ميزانية المعدات لهذا الفصل؟": [
+   "meeting_05_p1_c1",
+   "doc30_p26_c1",
+   "doc30_p21_c1",
+   "doc26_p7_c1",
+   "doc30_p30_c1"
+  ],
+  "كم ساعة يعمل المولد يومياً؟": [
+   "meeting_05_p1_c1",
+   "doc25_p7_c1",
+   "doc28_p3_c1",
+   "doc26_p7_c1",
+   "doc25_p9_c1"
+  ],
+  "ما هو مزود الإنترنت الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc22_p3_c3",
+   "doc30_p36_c1",
+   "doc22_p3_c1",
+   "doc25_p1_c1"
+  ],
+  "ما هي سرعة خط الإنترنت الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc25_p1_c2",
+   "doc25_p2_c1",
+   "doc25_p1_c1",
+   "doc25_p8_c2"
+  ],
+  "متى موعد نقل المكتب؟": [
+   "scan_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc26_p2_c1",
+   "doc25_p7_c1",
+   "doc30_p23_c1"
+  ],
+  "كم موظفاً يتسع المكتب الجديد؟": [
+   "meeting_05_p1_c1",
+   "scan_04_p1_c1",
+   "doc25_p7_c1",
+   "doc25_p9_c2",
+   "doc23_p3_c2"
+  ],
+  "كم تبلغ تكلفة الإيجار الشهري للمكتب الجديد؟": [
+   "scan_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc25_p7_c1",
+   "doc28_p6_c1",
+   "doc25_p9_c2"
+  ],
+  "من هي مسؤولة المشتريات؟": [
+   "meeting_05_p1_c1",
+   "doc23_p4_c3",
+   "doc23_p4_c2",
+   "doc24_p13_c1",
+   "doc24_p11_c1"
+  ],
+  "ما هي فترة الضمان على الخوادم الجديدة؟": [
+   "meeting_05_p1_c1",
+   "doc24_p16_c2",
+   "doc23_p6_c1",
+   "doc24_p16_c1",
+   "doc25_p9_c2"
+  ],
+  "Qui est la directrice de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p38_c2",
+   "doc37_p30_c1",
+   "doc37_p45_c1"
+  ],
+  "Quel est le montant du partenariat pour la première année ?": [
+   "meeting_06_p1_c1",
+   "doc35_p6_c1",
+   "doc37_p43_c2",
+   "doc37_p4_c2",
+   "doc37_p30_c2"
+  ],
+  "Combien de temps durera la phase pilote ?": [
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc37_p56_c1",
+   "doc27_p3_c1",
+   "doc37_p12_c2"
+  ],
+  "Dans quelle ville le serveur sera-t-il hébergé ?": [
+   "meeting_06_p1_c1",
+   "doc36_p2_c1",
+   "doc37_p5_c1",
+   "doc34_p8_c1",
+   "doc40_p9_c1"
+  ],
+  "Combien d'ingénieurs seront détachés sur le projet ?": [
+   "doc34_p7_c1",
+   "doc34_p5_c1",
+   "meeting_06_p1_c1",
+   "doc34_p3_c1",
+   "doc34_p2_c1"
+  ],
+  "Quand aura lieu la réunion de suivi ?": [
+   "meeting_06_p1_c1",
+   "doc37_p2_c1",
+   "doc37_p2_c2",
+   "doc34_p5_c2",
+   "scan_05_p1_c1"
+  ],
+  "Dans quelle langue les rapports mensuels seront-ils rédigés ?": [
+   "meeting_06_p1_c1",
+   "doc31_p1_c2",
+   "doc34_p8_c1",
+   "doc37_p5_c1",
+   "doc34_p7_c1"
+  ],
+  "Quel est le délai de réponse aux incidents ?": [
+   "meeting_06_p1_c1",
+   "doc34_p12_c1",
+   "doc37_p6_c1",
+   "doc34_p12_c2",
+   "doc34_p6_c2"
+  ],
+  "Qui est le responsable technique chez Lumière Data ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc34_p13_c1",
+   "doc35_p4_c2",
+   "doc32_p1_c1"
+  ],
+  "Quel est le taux de précision visé ?": [
+   "meeting_06_p1_c1",
+   "doc37_p14_c1",
+   "doc37_p19_c2",
+   "doc37_p45_c1",
+   "doc37_p35_c2"
+  ],
+  "Combien de documents de test seront préparés ?": [
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc37_p56_c1",
+   "doc34_p10_c2",
+   "doc37_p38_c1"
+  ],
+  "Combien de jours durera la formation des utilisateurs ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc38_p3_c1",
+   "doc37_p56_c1"
+  ],
+  "Quel outil sera utilisé pour suivre les tâches ?": [
+   "doc35_p5_c1",
+   "doc37_p36_c1",
+   "doc37_p25_c2",
+   "meeting_06_p1_c1",
+   "doc33_p1_c2"
+  ],
+  "À combien sont plafonnés les frais de déplacement par mission ?": [
+   "meeting_06_p1_c1",
+   "doc37_p44_c2",
+   "doc34_p7_c1",
+   "doc37_p56_c1",
+   "doc37_p43_c2"
+  ],
+  "Quelle est la date de signature du contrat ?": [
+   "meeting_06_p1_c1",
+   "doc33_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p45_c1",
+   "doc37_p38_c2"
+  ],
+  "Combien de langues le système prend-il en charge ?": [
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc37_p56_c1",
+   "doc37_p54_c1",
+   "doc37_p9_c1"
+  ],
+  "Quel règlement les données respectent-elles ?": [
+   "doc36_p4_c2",
+   "doc36_p2_c2",
+   "meeting_06_p1_c1",
+   "doc35_p3_c1",
+   "doc36_p4_c1"
+  ],
+  "Où aura lieu l'atelier de lancement ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc35_p6_c1",
+   "doc37_p44_c3",
+   "doc37_p54_c2"
+  ],
+  "Quelle sera la fréquence des rapports ?": [
+   "meeting_06_p1_c1",
+   "doc36_p1_c2",
+   "doc37_p45_c1",
+   "doc37_p53_c1",
+   "doc31_p1_c2"
+  ],
+  "Quelle pénalité s'applique en cas de retard ?": [
+   "meeting_06_p1_c1",
+   "doc37_p26_c2",
+   "doc37_p27_c2",
+   "doc39_p2_c2",
+   "doc35_p3_c1"
+  ],
+  "What is the visitor parking fee at the Cedar Analytics office?": [
+   "doc07_p40_c1",
+   "doc07_p1_c1",
+   "doc07_p31_c1",
+   "doc07_p26_c1",
+   "doc07_p36_c1"
+  ],
+  "Who won the internal hackathon in 2025?": [
+   "doc13_p5_c2",
+   "doc09_p3_c1",
+   "doc08_p11_c2",
+   "doc07_p43_c1",
+   "doc13_p5_c1"
+  ],
+  "What is the name of the municipality's mayor?": [
+   "doc17_p1_c1",
+   "doc07_p5_c1",
+   "meeting_01_p1_c1",
+   "meeting_04_p1_c1",
+   "doc17_p6_c1"
+  ],
+  "How many GPUs does Lumière Data own?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c2",
+   "meeting_03_p1_c1"
+  ],
+  "What was Atlas's budget in 2024?": [
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "meeting_01_p1_c1",
+   "doc26_p8_c1",
+   "doc27_p6_c2"
+  ],
+  "Which cloud provider hosts the company email?": [
+   "doc18_p8_c1",
+   "doc05_p9_c2",
+   "doc02_p4_c2",
+   "doc01_p1_c1",
+   "doc03_p1_c1"
+  ],
+  "What is Omar Khoury's phone number?": [
+   "scan_01_p1_c1",
+   "meeting_02_p1_c1",
+   "meeting_01_p1_c1",
+   "meeting_06_p1_c1",
+   "meeting_04_p1_c1"
+  ],
+  "When is the company's annual party?": [
+   "meeting_02_p1_c1",
+   "doc02_p4_c1",
+   "doc02_p4_c2",
+   "doc01_p1_c1",
+   "doc03_p1_c1"
+  ],
+  "ما هو راتب مدير العمليات؟": [
+   "doc22_p3_c3",
+   "meeting_05_p1_c1",
+   "doc30_p36_c1",
+   "doc26_p2_c1",
+   "doc22_p3_c1"
+  ],
+  "كم عدد الطوابق في مبنى البلدية؟": [
+   "doc25_p7_c1",
+   "meeting_04_p1_c1",
+   "scan_04_p1_c1",
+   "doc30_p39_c1",
+   "doc23_p2_c3"
+  ],
+  "ما هو اسم مدير شركة IDM؟": [
+   "doc22_p3_c3",
+   "meeting_05_p1_c1",
+   "doc30_p36_c1",
+   "doc22_p3_c1",
+   "doc26_p7_c1"
+  ],
+  "متى تأسست شركة Cedar Analytics؟": [
+   "doc05_p13_c2",
+   "doc05_p10_c2",
+   "doc05_p10_c1",
+   "doc26_p2_c1",
+   "doc23_p5_c1"
+  ],
+  "كم يبلغ سعر المولد الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc25_p7_c1",
+   "doc22_p3_c1",
+   "doc25_p9_c2",
+   "doc23_p3_c2"
+  ],
+  "ما هي ساعات عمل البلدية يوم السبت؟": [
+   "meeting_04_p1_c1",
+   "doc25_p2_c1",
+   "meeting_05_p1_c1",
+   "doc30_p32_c1",
+   "doc24_p21_c1"
+  ],
+  "Quel est le chiffre d'affaires de Lumière Data ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p35_c2",
+   "doc35_p5_c2",
+   "doc37_p26_c2"
+  ],
+  "Combien d'employés travaillent à Marseille ?": [
+   "doc34_p7_c1",
+   "doc36_p2_c2",
+   "doc37_p56_c1",
+   "meeting_06_p1_c1",
+   "doc37_p37_c1"
+  ],
+  "Quel est le nom du directeur financier de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p55_c2",
+   "doc36_p1_c1",
+   "doc34_p12_c1"
+  ],
+  "Quelle est l'adresse exacte du bureau de Paris ?": [
+   "doc35_p5_c2",
+   "meeting_06_p1_c1",
+   "doc33_p1_c1",
+   "doc37_p52_c2",
+   "doc31_p2_c1"
+  ],
+  "Quand Lumière Data a-t-elle été fondée ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc36_p1_c1",
+   "doc37_p24_c2",
+   "doc37_p4_c1"
+  ],
+  "Quel est le budget marketing pour 2027 ?": [
+   "scan_02_p1_c1",
+   "doc37_p48_c2",
+   "doc37_p35_c2",
+   "doc35_p5_c2",
+   "meeting_01_p1_c1"
+  ]
+ },
+ "dense": {
+  "What is the approved first-year budget for Project Atlas?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc11_p4_c1",
+   "doc05_p9_c1"
+  ],
+  "Who is the project director for Atlas?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc11_p3_c1",
+   "doc11_p11_c1"
+  ],
+  "When is the Atlas pilot launch planned?": [
+   "scan_02_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "doc05_p9_c1",
+   "doc05_p10_c1"
+  ],
+  "At how many sites will the Atlas pilot run?": [
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "meeting_01_p1_c1",
+   "doc11_p3_c1",
+   "doc11_p11_c1"
+  ],
+  "What is the total cost of the GPU line for Atlas?": [
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "doc05_p9_c1",
+   "doc05_p10_c1",
+   "scan_02_p1_c1"
+  ],
+  "Who owns the Atlas data pipeline?": [
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc12_p3_c1",
+   "doc05_p2_c1"
+  ],
+  "On which day is the weekly Atlas sync held?": [
+   "scan_02_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "doc15_p2_c2",
+   "doc05_p10_c1"
+  ],
+  "How often must passwords be changed under the new rule?": [
+   "meeting_02_p1_c1",
+   "doc11_p55_c1",
+   "doc12_p23_c1",
+   "doc11_p48_c1",
+   "doc05_p8_c1"
+  ],
+  "What was the click rate of the September phishing test?": [
+   "meeting_02_p1_c1",
+   "doc07_p22_c1",
+   "doc07_p23_c1",
+   "doc07_p27_c1",
+   "doc07_p26_c1"
+  ],
+  "Who is the company's security officer?": [
+   "doc05_p8_c1",
+   "meeting_02_p1_c1",
+   "doc12_p37_c1",
+   "doc05_p9_c1",
+   "doc03_p1_c1"
+  ],
+  "By what date must all laptops have full disk encryption?": [
+   "doc12_p3_c1",
+   "meeting_02_p1_c1",
+   "doc12_p39_c1",
+   "doc12_p37_c1",
+   "doc03_p1_c1"
+  ],
+  "How many laptops does the company have?": [
+   "doc05_p9_c1",
+   "doc05_p10_c1",
+   "doc05_p2_c1",
+   "doc05_p6_c1",
+   "doc05_p8_c1"
+  ],
+  "Which VPN is replacing OpenVPN?": [
+   "doc03_p1_c1",
+   "meeting_02_p1_c1",
+   "doc12_p39_c1",
+   "doc12_p3_c1",
+   "doc12_p42_c1"
+  ],
+  "When is the next incident response drill?": [
+   "meeting_02_p1_c1",
+   "doc07_p41_c1",
+   "doc07_p42_c1",
+   "doc07_p40_c2",
+   "doc07_p43_c1"
+  ],
+  "How many open positions are in the hiring plan?": [
+   "meeting_03_p1_c1",
+   "doc09_p8_c1",
+   "meeting_01_p1_c1",
+   "doc02_p2_c2",
+   "doc08_p7_c1"
+  ],
+  "What is the monthly salary band for a junior engineer?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "doc05_p9_c1",
+   "doc05_p10_c1",
+   "doc05_p2_c1"
+  ],
+  "Who is the HR lead?": [
+   "doc05_p10_c1",
+   "doc05_p9_c1",
+   "doc05_p6_c1",
+   "meeting_03_p1_c1",
+   "doc11_p55_c1"
+  ],
+  "How many people sit on each interview panel?": [
+   "doc05_p8_c1",
+   "doc37_p4_c2",
+   "scan_01_p1_c1",
+   "doc05_p9_c1",
+   "doc37_p21_c1"
+  ],
+  "How much is the relocation allowance?": [
+   "scan_03_p1_c1",
+   "doc05_p8_c1",
+   "doc05_p12_c1",
+   "doc05_p9_c1",
+   "doc05_p10_c1"
+  ],
+  "When do the job ads go live?": [
+   "doc05_p9_c1",
+   "doc05_p11_c1",
+   "doc05_p2_c1",
+   "doc05_p10_c1",
+   "doc05_p12_c1"
+  ],
+  "كم عدد البلديات المشاركة في المرحلة الأولى؟": [
+   "meeting_04_p1_c1",
+   "doc30_p40_c1",
+   "doc30_p36_c1",
+   "doc30_p1_c2",
+   "doc30_p7_c1"
+  ],
+  "من هو ممثل البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc21_p1_c1",
+   "doc30_p9_c1",
+   "doc22_p3_c2",
+   "doc30_p40_c1"
+  ],
+  "ما هي مدة العقد مع البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc30_p33_c1",
+   "doc26_p1_c1",
+   "doc30_p2_c1",
+   "doc21_p1_c1"
+  ],
+  "ما هي قيمة الدفعة الأولى؟": [
+   "doc29_p8_c1",
+   "doc29_p9_c1",
+   "doc26_p1_c1",
+   "doc30_p19_c1",
+   "doc29_p3_c1"
+  ],
+  "متى موعد تسليم التقرير الأول للبلدية؟": [
+   "meeting_04_p1_c1",
+   "doc27_p1_c1",
+   "doc29_p7_c1",
+   "doc29_p9_c1",
+   "doc29_p8_c1"
+  ],
+  "ما هي لغة الواجهة الأساسية؟": [
+   "doc30_p28_c1",
+   "doc30_p13_c1",
+   "doc30_p21_c1",
+   "doc30_p5_c1",
+   "doc24_p12_c1"
+  ],
+  "كم عدد المستخدمين المتوقعين من موظفي البلديات؟": [
+   "meeting_04_p1_c1",
+   "doc30_p9_c1",
+   "doc21_p1_c1",
+   "doc30_p2_c1",
+   "doc26_p1_c1"
+  ],
+  "ما هي نسبة التوفر المطلوبة؟": [
+   "doc25_p6_c2",
+   "doc25_p12_c2",
+   "doc27_p1_c1",
+   "doc29_p5_c1",
+   "doc27_p3_c1"
+  ],
+  "من سيكتب المواصفات التقنية؟": [
+   "doc24_p8_c1",
+   "doc21_p1_c1",
+   "doc30_p36_c1",
+   "doc24_p12_c2",
+   "doc30_p16_c1"
+  ],
+  "أين سيعقد الاجتماع القادم مع البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc25_p11_c1",
+   "doc30_p9_c1",
+   "doc25_p9_c2",
+   "doc25_p2_c2"
+  ],
+  "من هو مدير العمليات؟": [
+   "doc30_p9_c1",
+   "doc26_p1_c1",
+   "doc24_p17_c1",
+   "doc24_p9_c1",
+   "doc26_p6_c1"
+  ],
+  "ما هي ميزانية المعدات لهذا الفصل؟": [
+   "meeting_05_p1_c1",
+   "doc29_p8_c1",
+   "scan_04_p1_c1",
+   "doc30_p33_c1",
+   "doc28_p6_c1"
+  ],
+  "كم ساعة يعمل المولد يومياً؟": [
+   "meeting_05_p1_c1",
+   "doc30_p33_c1",
+   "doc30_p41_c1",
+   "doc30_p2_c1",
+   "doc30_p6_c1"
+  ],
+  "ما هو مزود الإنترنت الجديد؟": [
+   "doc24_p14_c1",
+   "doc21_p1_c1",
+   "doc24_p12_c2",
+   "doc24_p13_c2",
+   "doc30_p17_c1"
+  ],
+  "ما هي سرعة خط الإنترنت الجديد؟": [
+   "doc27_p3_c1",
+   "doc26_p2_c1",
+   "doc26_p7_c1",
+   "meeting_05_p1_c1",
+   "doc30_p2_c1"
+  ],
+  "متى موعد نقل المكتب؟": [
+   "scan_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc23_p3_c2",
+   "doc30_p12_c1",
+   "doc23_p3_c3"
+  ],
+  "كم موظفاً يتسع المكتب الجديد؟": [
+   "scan_04_p1_c1",
+   "doc30_p9_c1",
+   "meeting_05_p1_c1",
+   "doc25_p3_c1",
+   "doc25_p9_c2"
+  ],
+  "كم تبلغ تكلفة الإيجار الشهري للمكتب الجديد؟": [
+   "scan_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc25_p3_c1",
+   "doc30_p33_c1",
+   "doc29_p8_c1"
+  ],
+  "من هي مسؤولة المشتريات؟": [
+   "doc29_p8_c1",
+   "doc30_p11_c2",
+   "doc26_p1_c1",
+   "doc30_p9_c1",
+   "doc30_p30_c2"
+  ],
+  "ما هي فترة الضمان على الخوادم الجديدة؟": [
+   "meeting_05_p1_c1",
+   "doc26_p1_c1",
+   "doc27_p3_c1",
+   "doc26_p2_c1",
+   "doc24_p8_c1"
+  ],
+  "Qui est la directrice de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc36_p4_c2",
+   "doc37_p4_c1",
+   "doc37_p29_c1"
+  ],
+  "Quel est le montant du partenariat pour la première année ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p51_c2",
+   "doc37_p15_c2",
+   "doc37_p46_c2"
+  ],
+  "Combien de temps durera la phase pilote ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc34_p9_c1",
+   "doc34_p3_c1",
+   "doc37_p39_c1"
+  ],
+  "Dans quelle ville le serveur sera-t-il hébergé ?": [
+   "doc36_p3_c2",
+   "doc32_p3_c1",
+   "doc35_p5_c2",
+   "doc11_p44_c1",
+   "doc32_p2_c1"
+  ],
+  "Combien d'ingénieurs seront détachés sur le projet ?": [
+   "doc34_p7_c1",
+   "doc37_p29_c1",
+   "doc34_p8_c1",
+   "doc25_p7_c1",
+   "scan_05_p1_c1"
+  ],
+  "Quand aura lieu la réunion de suivi ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p1_c1",
+   "doc34_p5_c2",
+   "doc35_p6_c1"
+  ],
+  "Dans quelle langue les rapports mensuels seront-ils rédigés ?": [
+   "doc37_p20_c2",
+   "doc37_p19_c2",
+   "doc37_p36_c1",
+   "doc37_p19_c1",
+   "doc37_p25_c1"
+  ],
+  "Quel est le délai de réponse aux incidents ?": [
+   "doc31_p2_c2",
+   "doc34_p9_c2",
+   "doc37_p55_c1",
+   "doc37_p27_c1",
+   "doc37_p1_c1"
+  ],
+  "Qui est le responsable technique chez Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc36_p4_c2",
+   "doc37_p4_c1",
+   "doc37_p35_c1"
+  ],
+  "Quel est le taux de précision visé ?": [
+   "doc37_p14_c1",
+   "doc37_p13_c2",
+   "doc38_p1_c1",
+   "doc37_p31_c1",
+   "doc37_p30_c1"
+  ],
+  "Combien de documents de test seront préparés ?": [
+   "meeting_06_p1_c1",
+   "doc37_p20_c2",
+   "doc37_p8_c2",
+   "doc37_p30_c1",
+   "doc37_p30_c2"
+  ],
+  "Combien de jours durera la formation des utilisateurs ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p20_c2",
+   "doc37_p4_c1",
+   "doc32_p2_c2"
+  ],
+  "Quel outil sera utilisé pour suivre les tâches ?": [
+   "doc34_p5_c2",
+   "doc34_p2_c2",
+   "doc35_p5_c1",
+   "doc37_p2_c1",
+   "doc34_p3_c2"
+  ],
+  "À combien sont plafonnés les frais de déplacement par mission ?": [
+   "doc35_p5_c1",
+   "doc36_p3_c2",
+   "doc37_p19_c1",
+   "doc37_p8_c2",
+   "meeting_06_p1_c1"
+  ],
+  "Quelle est la date de signature du contrat ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p51_c2",
+   "doc34_p3_c1",
+   "doc38_p3_c1"
+  ],
+  "Combien de langues le système prend-il en charge ?": [
+   "doc37_p20_c2",
+   "doc37_p4_c1",
+   "doc37_p9_c1",
+   "meeting_06_p1_c1",
+   "doc37_p8_c2"
+  ],
+  "Quel règlement les données respectent-elles ?": [
+   "doc32_p3_c1",
+   "doc36_p4_c2",
+   "doc35_p3_c1",
+   "doc36_p2_c2",
+   "doc36_p1_c2"
+  ],
+  "Où aura lieu l'atelier de lancement ?": [
+   "scan_05_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p51_c3",
+   "meeting_01_p1_c1"
+  ],
+  "Quelle sera la fréquence des rapports ?": [
+   "doc37_p29_c1",
+   "meeting_06_p1_c1",
+   "doc37_p20_c2",
+   "doc37_p4_c2",
+   "doc37_p19_c1"
+  ],
+  "Quelle pénalité s'applique en cas de retard ?": [
+   "doc37_p55_c1",
+   "doc37_p46_c2",
+   "doc37_p44_c3",
+   "doc37_p48_c1",
+   "doc37_p51_c3"
+  ],
+  "What is the visitor parking fee at the Cedar Analytics office?": [
+   "doc05_p10_c1",
+   "doc05_p9_c1",
+   "doc05_p5_c1",
+   "doc05_p2_c1",
+   "doc12_p37_c1"
+  ],
+  "Who won the internal hackathon in 2025?": [
+   "doc12_p3_c1",
+   "meeting_02_p1_c1",
+   "meeting_01_p1_c1",
+   "doc13_p4_c2",
+   "doc12_p37_c1"
+  ],
+  "What is the name of the municipality's mayor?": [
+   "doc11_p55_c1",
+   "doc05_p10_c1",
+   "doc05_p8_c1",
+   "doc05_p6_c1",
+   "doc05_p12_c1"
+  ],
+  "How many GPUs does Lumière Data own?": [
+   "meeting_06_p1_c1",
+   "doc05_p6_c1",
+   "doc05_p8_c1",
+   "doc05_p14_c1",
+   "doc05_p3_c1"
+  ],
+  "What was Atlas's budget in 2024?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc12_p7_c1",
+   "doc12_p3_c1"
+  ],
+  "Which cloud provider hosts the company email?": [
+   "doc05_p9_c1",
+   "doc05_p2_c1",
+   "doc05_p10_c1",
+   "doc05_p5_c1",
+   "doc05_p8_c1"
+  ],
+  "What is Omar Khoury's phone number?": [
+   "doc05_p8_c1",
+   "doc05_p11_c1",
+   "doc05_p10_c1",
+   "doc11_p55_c1",
+   "doc05_p6_c1"
+  ],
+  "When is the company's annual party?": [
+   "doc05_p10_c1",
+   "doc05_p9_c1",
+   "doc05_p3_c1",
+   "doc05_p2_c1",
+   "doc05_p8_c1"
+  ],
+  "ما هو راتب مدير العمليات؟": [
+   "doc30_p9_c1",
+   "scan_04_p1_c1",
+   "doc26_p1_c1",
+   "doc29_p8_c1",
+   "doc29_p4_c1"
+  ],
+  "كم عدد الطوابق في مبنى البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc30_p40_c1",
+   "doc21_p1_c1",
+   "doc30_p9_c1",
+   "doc30_p41_c1"
+  ],
+  "ما هو اسم مدير شركة IDM؟": [
+   "meeting_05_p1_c1",
+   "doc24_p33_c1",
+   "doc29_p8_c1",
+   "doc29_p7_c1",
+   "doc21_p1_c1"
+  ],
+  "متى تأسست شركة Cedar Analytics؟": [
+   "doc27_p1_c1",
+   "doc26_p7_c1",
+   "doc24_p22_c1",
+   "doc29_p8_c1",
+   "doc28_p1_c1"
+  ],
+  "كم يبلغ سعر المولد الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc30_p20_c1",
+   "doc30_p33_c1",
+   "doc30_p6_c1",
+   "doc30_p9_c1"
+  ],
+  "ما هي ساعات عمل البلدية يوم السبت؟": [
+   "meeting_04_p1_c1",
+   "doc30_p2_c1",
+   "doc30_p9_c1",
+   "doc27_p6_c1",
+   "doc30_p33_c1"
+  ],
+  "Quel est le chiffre d'affaires de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p4_c1",
+   "doc37_p29_c1",
+   "doc37_p19_c1"
+  ],
+  "Combien d'employés travaillent à Marseille ?": [
+   "doc37_p29_c1",
+   "doc37_p21_c1",
+   "scan_05_p1_c1",
+   "doc37_p20_c2",
+   "doc37_p4_c1"
+  ],
+  "Quel est le nom du directeur financier de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p4_c1",
+   "doc37_p19_c1",
+   "doc35_p5_c1"
+  ],
+  "Quelle est l'adresse exacte du bureau de Paris ?": [
+   "doc35_p5_c2",
+   "scan_05_p1_c1",
+   "doc37_p4_c1",
+   "doc37_p21_c1",
+   "doc37_p13_c2"
+  ],
+  "Quand Lumière Data a-t-elle été fondée ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc36_p4_c2",
+   "doc37_p19_c1",
+   "doc37_p4_c1"
+  ],
+  "Quel est le budget marketing pour 2027 ?": [
+   "meeting_06_p1_c1",
+   "doc34_p2_c2",
+   "doc37_p29_c1",
+   "doc38_p1_c1",
+   "doc37_p34_c1"
+  ]
+ },
+ "hybrid": {
+  "What is the approved first-year budget for Project Atlas?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc02_p2_c2",
+   "doc11_p4_c1"
+  ],
+  "Who is the project director for Atlas?": [
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc11_p3_c1",
+   "doc08_p5_c1"
+  ],
+  "When is the Atlas pilot launch planned?": [
+   "scan_02_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_02_p1_c1",
+   "doc05_p9_c1"
+  ],
+  "At how many sites will the Atlas pilot run?": [
+   "scan_02_p1_c1",
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c1"
+  ],
+  "What is the total cost of the GPU line for Atlas?": [
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc05_p9_c1",
+   "doc11_p11_c1"
+  ],
+  "Who owns the Atlas data pipeline?": [
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc05_p6_c1",
+   "doc05_p3_c1"
+  ],
+  "On which day is the weekly Atlas sync held?": [
+   "scan_02_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_01_p1_c1",
+   "doc06_p1_c1",
+   "meeting_02_p1_c1"
+  ],
+  "How often must passwords be changed under the new rule?": [
+   "meeting_02_p1_c1",
+   "doc12_p3_c1",
+   "doc11_p57_c1",
+   "doc11_p47_c1",
+   "doc11_p3_c1"
+  ],
+  "What was the click rate of the September phishing test?": [
+   "meeting_02_p1_c1",
+   "doc07_p26_c1",
+   "doc07_p22_c1",
+   "doc07_p25_c1",
+   "doc11_p6_c1"
+  ],
+  "Who is the company's security officer?": [
+   "meeting_02_p1_c1",
+   "doc05_p8_c1",
+   "doc03_p1_c1",
+   "doc02_p4_c2",
+   "doc10_p5_c1"
+  ],
+  "By what date must all laptops have full disk encryption?": [
+   "meeting_02_p1_c1",
+   "doc03_p1_c1",
+   "doc12_p3_c1",
+   "doc07_p27_c1",
+   "doc07_p31_c2"
+  ],
+  "How many laptops does the company have?": [
+   "doc08_p7_c1",
+   "meeting_02_p1_c1",
+   "doc05_p10_c2",
+   "doc03_p1_c1",
+   "doc05_p10_c1"
+  ],
+  "Which VPN is replacing OpenVPN?": [
+   "meeting_02_p1_c1",
+   "doc03_p1_c1",
+   "doc11_p18_c1",
+   "doc09_p6_c1",
+   "doc38_p2_c2"
+  ],
+  "When is the next incident response drill?": [
+   "meeting_02_p1_c1",
+   "doc07_p40_c2",
+   "doc07_p1_c1",
+   "doc07_p41_c1",
+   "doc07_p35_c1"
+  ],
+  "How many open positions are in the hiring plan?": [
+   "meeting_03_p1_c1",
+   "doc08_p7_c1",
+   "doc09_p8_c1",
+   "doc07_p28_c1",
+   "doc08_p4_c1"
+  ],
+  "What is the monthly salary band for a junior engineer?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "meeting_02_p1_c1",
+   "doc02_p2_c1",
+   "doc05_p9_c1"
+  ],
+  "Who is the HR lead?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "meeting_02_p1_c1",
+   "doc07_p5_c1",
+   "doc07_p3_c1"
+  ],
+  "How many people sit on each interview panel?": [
+   "meeting_03_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c2",
+   "doc05_p10_c1",
+   "doc08_p9_c1"
+  ],
+  "How much is the relocation allowance?": [
+   "scan_03_p1_c1",
+   "meeting_03_p1_c1",
+   "doc05_p8_c1",
+   "doc07_p28_c1",
+   "doc05_p10_c1"
+  ],
+  "When do the job ads go live?": [
+   "meeting_03_p1_c1",
+   "doc05_p11_c1",
+   "doc05_p9_c1",
+   "doc05_p2_c1",
+   "doc05_p12_c1"
+  ],
+  "كم عدد البلديات المشاركة في المرحلة الأولى؟": [
+   "meeting_04_p1_c1",
+   "doc25_p7_c1",
+   "doc30_p1_c2",
+   "doc22_p3_c2",
+   "doc21_p1_c1"
+  ],
+  "من هو ممثل البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc21_p1_c1",
+   "doc24_p10_c2",
+   "doc30_p36_c1",
+   "doc22_p3_c2"
+  ],
+  "ما هي مدة العقد مع البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc30_p30_c1",
+   "doc30_p33_c1",
+   "doc30_p36_c1",
+   "doc26_p7_c1"
+  ],
+  "ما هي قيمة الدفعة الأولى؟": [
+   "meeting_04_p1_c1",
+   "doc30_p1_c2",
+   "doc29_p8_c1",
+   "doc26_p2_c1",
+   "doc26_p7_c1"
+  ],
+  "متى موعد تسليم التقرير الأول للبلدية؟": [
+   "meeting_04_p1_c1",
+   "scan_04_p1_c1",
+   "doc27_p7_c2",
+   "doc27_p1_c1",
+   "doc29_p7_c1"
+  ],
+  "ما هي لغة الواجهة الأساسية؟": [
+   "meeting_04_p1_c1",
+   "doc30_p13_c1",
+   "doc30_p16_c1",
+   "doc30_p28_c1",
+   "doc30_p36_c1"
+  ],
+  "كم عدد المستخدمين المتوقعين من موظفي البلديات؟": [
+   "meeting_04_p1_c1",
+   "doc25_p7_c1",
+   "scan_04_p1_c1",
+   "doc25_p9_c2",
+   "doc25_p9_c1"
+  ],
+  "ما هي نسبة التوفر المطلوبة؟": [
+   "meeting_04_p1_c1",
+   "doc25_p6_c2",
+   "doc26_p1_c1",
+   "doc26_p7_c1",
+   "doc23_p6_c1"
+  ],
+  "من سيكتب المواصفات التقنية؟": [
+   "meeting_04_p1_c1",
+   "doc24_p8_c1",
+   "doc28_p6_c1",
+   "doc24_p16_c2",
+   "doc24_p6_c1"
+  ],
+  "أين سيعقد الاجتماع القادم مع البلدية؟": [
+   "meeting_04_p1_c1",
+   "doc22_p2_c2",
+   "doc25_p9_c2",
+   "doc22_p3_c1",
+   "doc30_p40_c1"
+  ],
+  "من هو مدير العمليات؟": [
+   "meeting_05_p1_c1",
+   "doc26_p2_c1",
+   "doc26_p3_c1",
+   "doc24_p17_c1",
+   "doc28_p5_c1"
+  ],
+  "ما هي ميزانية المعدات لهذا الفصل؟": [
+   "meeting_05_p1_c1",
+   "doc26_p7_c1",
+   "doc28_p6_c1",
+   "doc29_p8_c1",
+   "scan_04_p1_c1"
+  ],
+  "كم ساعة يعمل المولد يومياً؟": [
+   "meeting_05_p1_c1",
+   "doc25_p7_c1",
+   "doc26_p7_c1",
+   "doc28_p3_c1",
+   "doc25_p9_c1"
+  ],
+  "ما هو مزود الإنترنت الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc22_p3_c3",
+   "doc21_p1_c1",
+   "doc21_p2_c1",
+   "doc30_p36_c1"
+  ],
+  "ما هي سرعة خط الإنترنت الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc26_p7_c1",
+   "doc26_p2_c1",
+   "doc25_p1_c2",
+   "doc23_p3_c2"
+  ],
+  "متى موعد نقل المكتب؟": [
+   "scan_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc26_p2_c1",
+   "doc23_p3_c2",
+   "doc24_p18_c1"
+  ],
+  "كم موظفاً يتسع المكتب الجديد؟": [
+   "meeting_05_p1_c1",
+   "scan_04_p1_c1",
+   "doc25_p7_c1",
+   "doc25_p9_c2",
+   "doc30_p9_c1"
+  ],
+  "كم تبلغ تكلفة الإيجار الشهري للمكتب الجديد؟": [
+   "scan_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc25_p7_c1",
+   "doc28_p6_c1",
+   "doc23_p3_c2"
+  ],
+  "من هي مسؤولة المشتريات؟": [
+   "meeting_05_p1_c1",
+   "doc23_p4_c3",
+   "doc29_p8_c1",
+   "doc30_p11_c2",
+   "doc30_p30_c1"
+  ],
+  "ما هي فترة الضمان على الخوادم الجديدة؟": [
+   "meeting_05_p1_c1",
+   "doc24_p16_c2",
+   "doc23_p6_c1",
+   "doc24_p16_c1",
+   "doc25_p9_c2"
+  ],
+  "Qui est la directrice de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc36_p4_c2",
+   "doc37_p37_c1",
+   "doc37_p1_c1"
+  ],
+  "Quel est le montant du partenariat pour la première année ?": [
+   "meeting_06_p1_c1",
+   "doc37_p4_c2",
+   "doc37_p30_c2",
+   "doc35_p6_c1",
+   "doc37_p51_c2"
+  ],
+  "Combien de temps durera la phase pilote ?": [
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc37_p56_c1",
+   "doc37_p12_c2",
+   "scan_05_p1_c1"
+  ],
+  "Dans quelle ville le serveur sera-t-il hébergé ?": [
+   "meeting_06_p1_c1",
+   "doc36_p2_c1",
+   "doc34_p8_c1",
+   "doc40_p9_c1",
+   "doc37_p5_c1"
+  ],
+  "Combien d'ingénieurs seront détachés sur le projet ?": [
+   "doc34_p7_c1",
+   "meeting_06_p1_c1",
+   "doc34_p6_c2",
+   "doc34_p3_c1",
+   "doc37_p15_c2"
+  ],
+  "Quand aura lieu la réunion de suivi ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc34_p5_c2",
+   "doc37_p1_c1",
+   "doc37_p2_c1"
+  ],
+  "Dans quelle langue les rapports mensuels seront-ils rédigés ?": [
+   "meeting_06_p1_c1",
+   "doc31_p1_c2",
+   "doc37_p5_c1",
+   "doc37_p22_c2",
+   "doc37_p19_c2"
+  ],
+  "Quel est le délai de réponse aux incidents ?": [
+   "meeting_06_p1_c1",
+   "doc34_p12_c2",
+   "doc34_p6_c2",
+   "doc34_p12_c1",
+   "doc37_p6_c1"
+  ],
+  "Qui est le responsable technique chez Lumière Data ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc36_p4_c2",
+   "doc36_p4_c1",
+   "doc35_p3_c1"
+  ],
+  "Quel est le taux de précision visé ?": [
+   "meeting_06_p1_c1",
+   "doc37_p14_c1",
+   "doc37_p19_c2",
+   "doc35_p5_c2",
+   "doc31_p1_c1"
+  ],
+  "Combien de documents de test seront préparés ?": [
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc34_p10_c2",
+   "doc37_p56_c1",
+   "doc37_p38_c1"
+  ],
+  "Combien de jours durera la formation des utilisateurs ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc38_p3_c1",
+   "doc37_p27_c1"
+  ],
+  "Quel outil sera utilisé pour suivre les tâches ?": [
+   "doc35_p5_c1",
+   "doc37_p36_c1",
+   "doc33_p1_c2",
+   "doc34_p3_c2",
+   "doc37_p20_c2"
+  ],
+  "À combien sont plafonnés les frais de déplacement par mission ?": [
+   "meeting_06_p1_c1",
+   "doc37_p44_c2",
+   "doc34_p7_c1",
+   "doc35_p5_c2",
+   "doc35_p5_c1"
+  ],
+  "Quelle est la date de signature du contrat ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc33_p1_c1",
+   "doc37_p51_c2",
+   "doc34_p3_c1"
+  ],
+  "Combien de langues le système prend-il en charge ?": [
+   "meeting_06_p1_c1",
+   "doc34_p7_c1",
+   "doc37_p9_c1",
+   "doc37_p54_c1",
+   "doc37_p56_c1"
+  ],
+  "Quel règlement les données respectent-elles ?": [
+   "doc36_p4_c2",
+   "doc36_p2_c2",
+   "doc35_p3_c1",
+   "meeting_06_p1_c1",
+   "doc36_p1_c2"
+  ],
+  "Où aura lieu l'atelier de lancement ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p44_c3",
+   "doc35_p6_c1",
+   "scan_01_p1_c1"
+  ],
+  "Quelle sera la fréquence des rapports ?": [
+   "meeting_06_p1_c1",
+   "doc36_p1_c2",
+   "doc37_p5_c1",
+   "doc37_p53_c1",
+   "doc37_p45_c1"
+  ],
+  "Quelle pénalité s'applique en cas de retard ?": [
+   "meeting_06_p1_c1",
+   "doc37_p26_c2",
+   "doc39_p2_c2",
+   "doc37_p27_c2",
+   "doc37_p46_c1"
+  ],
+  "What is the visitor parking fee at the Cedar Analytics office?": [
+   "doc05_p10_c1",
+   "doc07_p26_c1",
+   "doc07_p40_c1",
+   "doc07_p31_c1",
+   "doc07_p1_c1"
+  ],
+  "Who won the internal hackathon in 2025?": [
+   "doc13_p5_c2",
+   "doc13_p5_c1",
+   "doc12_p21_c1",
+   "doc07_p43_c1",
+   "doc13_p6_c1"
+  ],
+  "What is the name of the municipality's mayor?": [
+   "meeting_04_p1_c1",
+   "meeting_01_p1_c1",
+   "doc17_p1_c1",
+   "doc07_p5_c1",
+   "doc08_p12_c1"
+  ],
+  "How many GPUs does Lumière Data own?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc08_p7_c1",
+   "doc05_p10_c1",
+   "doc05_p10_c2"
+  ],
+  "What was Atlas's budget in 2024?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "scan_02_p1_c1",
+   "doc26_p8_c1",
+   "doc07_p30_c1"
+  ],
+  "Which cloud provider hosts the company email?": [
+   "doc18_p8_c1",
+   "doc05_p9_c2",
+   "doc05_p2_c1",
+   "doc05_p9_c1",
+   "doc03_p1_c1"
+  ],
+  "What is Omar Khoury's phone number?": [
+   "scan_01_p1_c1",
+   "meeting_01_p1_c1",
+   "meeting_02_p1_c1",
+   "meeting_06_p1_c1",
+   "meeting_04_p1_c1"
+  ],
+  "When is the company's annual party?": [
+   "meeting_02_p1_c1",
+   "doc02_p4_c1",
+   "doc02_p4_c2",
+   "doc05_p3_c1",
+   "doc05_p2_c1"
+  ],
+  "ما هو راتب مدير العمليات؟": [
+   "meeting_05_p1_c1",
+   "doc22_p3_c3",
+   "doc26_p2_c1",
+   "doc21_p1_c1",
+   "doc30_p36_c1"
+  ],
+  "كم عدد الطوابق في مبنى البلدية؟": [
+   "doc25_p7_c1",
+   "meeting_04_p1_c1",
+   "scan_04_p1_c1",
+   "doc21_p1_c1",
+   "doc30_p40_c1"
+  ],
+  "ما هو اسم مدير شركة IDM؟": [
+   "meeting_05_p1_c1",
+   "doc22_p3_c3",
+   "doc30_p36_c1",
+   "doc21_p1_c1",
+   "doc26_p7_c1"
+  ],
+  "متى تأسست شركة Cedar Analytics؟": [
+   "doc05_p10_c1",
+   "doc26_p2_c1",
+   "doc05_p13_c2",
+   "doc05_p10_c2",
+   "doc23_p5_c1"
+  ],
+  "كم يبلغ سعر المولد الجديد؟": [
+   "meeting_05_p1_c1",
+   "doc25_p7_c1",
+   "doc25_p9_c2",
+   "doc23_p3_c2",
+   "doc30_p20_c1"
+  ],
+  "ما هي ساعات عمل البلدية يوم السبت؟": [
+   "meeting_04_p1_c1",
+   "meeting_05_p1_c1",
+   "doc28_p3_c1",
+   "doc25_p2_c1",
+   "doc30_p36_c1"
+  ],
+  "Quel est le chiffre d'affaires de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc37_p21_c1",
+   "doc35_p5_c2",
+   "doc36_p4_c2"
+  ],
+  "Combien d'employés travaillent à Marseille ?": [
+   "doc34_p7_c1",
+   "doc36_p2_c2",
+   "doc37_p37_c1",
+   "meeting_06_p1_c1",
+   "doc37_p56_c1"
+  ],
+  "Quel est le nom du directeur financier de Lumière Data ?": [
+   "meeting_06_p1_c1",
+   "scan_05_p1_c1",
+   "doc36_p1_c1",
+   "doc37_p55_c2",
+   "doc35_p5_c2"
+  ],
+  "Quelle est l'adresse exacte du bureau de Paris ?": [
+   "doc35_p5_c2",
+   "meeting_06_p1_c1",
+   "doc33_p1_c1",
+   "doc37_p21_c1",
+   "doc37_p16_c1"
+  ],
+  "Quand Lumière Data a-t-elle été fondée ?": [
+   "scan_05_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p4_c1",
+   "doc36_p1_c1",
+   "doc36_p4_c2"
+  ],
+  "Quel est le budget marketing pour 2027 ?": [
+   "doc35_p5_c2",
+   "meeting_01_p1_c1",
+   "meeting_06_p1_c1",
+   "doc37_p35_c2",
+   "doc31_p1_c1"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+experiment,setting,metric,value,notes
+chrF,qwen2.5:7b en->ar,chrF,,pending: run in Colab
+chrF,qwen2.5:7b en->fr,chrF,,pending: run in Colab
+chrF,qwen2.5:7b ar->en,chrF,,pending: run in Colab
+chrF,qwen2.5:7b fr->en,chrF,,pending: run in Colab
+chrF,qwen2.5:3b en->ar,chrF,,pending: run in Colab
+chrF,qwen2.5:3b en->fr,chrF,,pending: run in Colab
+chrF,qwen2.5:3b ar->en,chrF,,pending: run in Colab
+chrF,qwen2.5:3b fr->en,chrF,,pending: run in Colab
