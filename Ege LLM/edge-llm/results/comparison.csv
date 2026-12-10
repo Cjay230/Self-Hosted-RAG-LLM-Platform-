@@ -1,3 +1,0 @@
-experiment,setting,metric,value,notes
-E5 question only,gpt-4o-mini,accuracy,,pending: run in Colab
-E6 same chunks,gpt-4o-mini,accuracy,,pending: run in Colab
